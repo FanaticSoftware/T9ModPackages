@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T21:58:02.081Z",
+  "generated": "2026-11-29T23:48:02.096Z",
   "mods": {
     "directors_cut": {
       "favorites": 266,
@@ -199,7 +199,7 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 38,
+      "favorites": 39,
       "rating": {
         "count": 6,
         "average": 4.7
@@ -451,7 +451,7 @@
       }
     },
     "pre_patch_weapons_6e4cf2": {
-      "favorites": 7,
+      "favorites": 8,
       "rating": {
         "count": 0,
         "average": 0
