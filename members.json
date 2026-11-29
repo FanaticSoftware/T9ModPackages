@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T21:37:54.835Z",
+  "generated": "2026-11-29T22:37:54.736Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1266,6 +1266,12 @@
       "id": "841731816259846174",
       "name": "BuilderJ29",
       "username": "builderj29",
+      "modder": true
+    },
+    {
+      "id": "981239236273512520",
+      "name": "BullDogGamer10",
+      "username": "bulldoggamer10.69",
       "modder": true
     },
     {
@@ -7428,6 +7434,12 @@
       "id": "748074756904845353",
       "name": "variant_bike63",
       "username": "foxclanyt123",
+      "modder": true
+    },
+    {
+      "id": "1382939818685628477",
+      "name": "Vas",
+      "username": "vaevyrr",
       "modder": true
     },
     {
