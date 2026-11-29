@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T13:38:00.613Z",
+  "generated": "2026-11-29T00:28:01.245Z",
   "mods": {
     "directors_cut": {
       "favorites": 266,
@@ -31,7 +31,7 @@
       }
     },
     "realism_mode": {
-      "favorites": 49,
+      "favorites": 50,
       "rating": {
         "count": 4,
         "average": 5
@@ -255,7 +255,7 @@
       }
     },
     "stackable_perks_cf3a81": {
-      "favorites": 15,
+      "favorites": 16,
       "rating": {
         "count": 0,
         "average": 0
