@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T22:37:54.793Z",
+  "generated": "2026-11-29T00:37:54.902Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -642,6 +642,12 @@
       "id": "347770060611387392",
       "name": "Ang3rSkillz",
       "username": "ang3rskillz",
+      "modder": true
+    },
+    {
+      "id": "1463125738260533321",
+      "name": "Angel ♱",
+      "username": "ang4l.b4by",
       "modder": true
     },
     {
@@ -4107,6 +4113,12 @@
       "modder": true
     },
     {
+      "id": "505350408479178753",
+      "name": "𝒦𝒾𝓉𝓉𝓎𝓇𝒶𝒾𝓈𝑒𝓇",
+      "username": "x4n4x.exe",
+      "modder": true
+    },
+    {
       "id": "247134686629855240",
       "name": "Kiyy",
       "username": "kiyy",
@@ -5718,6 +5730,12 @@
       "id": "364521883309441024",
       "name": "PsYchOxPray",
       "username": "lutraxxyoo",
+      "modder": true
+    },
+    {
+      "id": "1436039917796069501",
+      "name": "Public_Agent97",
+      "username": "therizzler_god.",
       "modder": true
     },
     {
