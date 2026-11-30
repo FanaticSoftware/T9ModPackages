@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T10:37:55.094Z",
+  "generated": "2026-11-30T11:37:55.208Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -2962,7 +2962,7 @@
     },
     {
       "id": "752277294109950062",
-      "name": "glare",
+      "name": "glare <>",
       "username": "flaqco",
       "modder": true
     },
