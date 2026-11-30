@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T11:37:55.208Z",
+  "generated": "2026-11-30T16:37:55.120Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -444,6 +444,12 @@
       "id": "135044460005425152",
       "name": "adl",
       "username": "yhsa",
+      "modder": true
+    },
+    {
+      "id": "1473798649229213903",
+      "name": "Adult Friend Finder 2016",
+      "username": "damon022648",
       "modder": true
     },
     {
@@ -2214,12 +2220,6 @@
       "id": "702196504533926078",
       "name": "DudeReally",
       "username": "dudereally",
-      "modder": true
-    },
-    {
-      "id": "1473798649229213903",
-      "name": "due",
-      "username": "damon022648",
       "modder": true
     },
     {
