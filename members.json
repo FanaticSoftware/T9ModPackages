@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T16:37:55.120Z",
+  "generated": "2026-11-30T17:37:55.165Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1956,6 +1956,12 @@
       "id": "1395706310712098837",
       "name": "Demian",
       "username": "hypezenox",
+      "modder": true
+    },
+    {
+      "id": "460006287971844107",
+      "name": "Dempsey's Demise",
+      "username": "midfix.",
       "modder": true
     },
     {
@@ -7212,12 +7218,6 @@
       "id": "594420944500686848",
       "name": "ToxicAtomic",
       "username": "toxicatomic",
-      "modder": true
-    },
-    {
-      "id": "1526863032741789767",
-      "name": "TrashPanda",
-      "username": "xxxtrashpandaraccxxx",
       "modder": true
     },
     {
