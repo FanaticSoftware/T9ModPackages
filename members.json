@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T06:37:54.853Z",
+  "generated": "2026-11-30T09:37:55.332Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -5235,12 +5235,6 @@
       "modder": true
     },
     {
-      "id": "627310420478132225",
-      "name": "Nikostreamsvt (Currently live)",
-      "username": "nikostreamsvt",
-      "modder": true
-    },
-    {
       "id": "845422038525018152",
       "name": "NikTheHick",
       "username": "nikmonroe4",
@@ -7272,6 +7266,12 @@
       "id": "718893634526904320",
       "name": "TTV_Kcharger_YT",
       "username": "ttv_kcharger_yt4425",
+      "modder": true
+    },
+    {
+      "id": "627310420478132225",
+      "name": "ttv/NikoStreamsVT (streaming rn)",
+      "username": "nikostreamsvt",
       "modder": true
     },
     {
