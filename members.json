@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T03:37:54.857Z",
+  "generated": "2026-11-30T04:37:55.128Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4638,6 +4638,12 @@
       "id": "1294884964978135042",
       "name": "Markus Thompson",
       "username": "omiscientstyx",
+      "modder": true
+    },
+    {
+      "id": "939301678488907816",
+      "name": "Mason",
+      "username": "mahooson",
       "modder": true
     },
     {
