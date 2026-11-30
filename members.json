@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T01:37:54.838Z",
+  "generated": "2026-11-30T02:37:54.854Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -60,12 +60,6 @@
       "id": "121697949813178370",
       "name": ".🍁",
       "username": ".nikita420",
-      "modder": true
-    },
-    {
-      "id": "1119675106143244399",
-      "name": ".EYN | 愛",
-      "username": "eyn_99",
       "modder": true
     },
     {
@@ -3525,12 +3519,6 @@
       "modder": true
     },
     {
-      "id": "218068892331933696",
-      "name": "jack",
-      "username": "zappzo",
-      "modder": true
-    },
-    {
       "id": "277433700075962369",
       "name": "Jack_",
       "username": "jack_0444",
@@ -5758,7 +5746,7 @@
     },
     {
       "id": "782403156243120129",
-      "name": "purseonafife",
+      "name": "purseonatree",
       "username": "purseonatree",
       "modder": true
     },
@@ -8208,6 +8196,12 @@
       "id": "508927785473933313",
       "name": "孙清",
       "username": "sunqing8054",
+      "modder": true
+    },
+    {
+      "id": "1119675106143244399",
+      "name": "愛 | EYN",
+      "username": "eyn_99",
       "modder": true
     },
     {
