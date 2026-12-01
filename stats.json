@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T17:08:03.816Z",
+  "generated": "2026-12-01T17:28:03.752Z",
   "mods": {
     "directors_cut": {
       "favorites": 267,
@@ -452,6 +452,13 @@
     },
     "pre_patch_weapons_6e4cf2": {
       "favorites": 8,
+      "rating": {
+        "count": 0,
+        "average": 0
+      }
+    },
+    "invisibility_skip": {
+      "favorites": 1,
       "rating": {
         "count": 0,
         "average": 0
