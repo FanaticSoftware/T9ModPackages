@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T18:37:55.387Z",
+  "generated": "2026-12-01T19:37:55.337Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3537,12 +3537,6 @@
       "modder": true
     },
     {
-      "id": "1014356274097430538",
-      "name": "Jackdaw",
-      "username": "jackdawmiles",
-      "modder": true
-    },
-    {
       "id": "1395845477777539234",
       "name": "Jackjd",
       "username": "jackjd0",
@@ -3774,6 +3768,12 @@
       "id": "1441617257200353312",
       "name": "JohnSmith2742",
       "username": "67master_84009",
+      "modder": true
+    },
+    {
+      "id": "1014356274097430538",
+      "name": "Jollydaw",
+      "username": "jackdawmiles",
       "modder": true
     },
     {
@@ -7038,12 +7038,6 @@
       "id": "473890726590283776",
       "name": "ThatOneSaraxisUser",
       "username": "thatonesaraxisuser",
-      "modder": true
-    },
-    {
-      "id": "592504870708183052",
-      "name": "THatPart",
-      "username": "thatpart",
       "modder": true
     },
     {
