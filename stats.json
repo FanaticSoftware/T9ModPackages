@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T03:28:03.218Z",
+  "generated": "2026-12-01T06:18:03.429Z",
   "mods": {
     "directors_cut": {
       "favorites": 267,
@@ -129,7 +129,7 @@
       }
     },
     "nacht_survival_396e21": {
-      "favorites": 65,
+      "favorites": 66,
       "rating": {
         "count": 6,
         "average": 4.8
@@ -143,7 +143,7 @@
       }
     },
     "dm_nacht_74d31a": {
-      "favorites": 49,
+      "favorites": 50,
       "rating": {
         "count": 7,
         "average": 4.9
