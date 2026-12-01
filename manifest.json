@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T16:53:24.305Z",
+  "generated": "2026-12-01T18:04:27.600Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1665,21 +1665,26 @@
         "Quality of Life",
         "Onslaught"
       ],
-      "changelog": "",
+      "changelog": "Updated thumbnail.",
       "noProgression": true,
       "highAlerts": [],
       "approved": {
         "by": "teaa_the_silliest",
         "byId": "1214090251178352677",
-        "at": "2026-12-01T16:53:23.929Z",
-        "thread": "https://discord.com/channels/1538475911203266600/1577132357910143062"
+        "at": "2026-12-01T18:04:27.149Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1577384789336399956"
       },
       "id": "invisibility_skip",
-      "version": "20261201-012051",
-      "file": "mod_packages/invisibility_skip/invisibility_skip-20261201-012051.cwm",
-      "size": 1035190,
-      "sha256": "35416ca34e84861fda95580474fb19d7353e4502edb01c160517e8b8e531e79a",
+      "version": "20261201-180358",
+      "file": "mod_packages/invisibility_skip/invisibility_skip-20261201-180358.cwm",
+      "size": 125798,
+      "sha256": "b48089f5bdedf8d0e22a22800681eb607a00bb4b2d6eb35cf6de011cae9805fd",
       "history": [
+        {
+          "version": "20261201-180358",
+          "changelog": "Updated thumbnail.",
+          "published": "2026-12-01T18:04:27.149Z"
+        },
         {
           "version": "20261201-012051",
           "changelog": "",
@@ -1687,7 +1692,7 @@
         }
       ],
       "thumbnail": "mod_packages/invisibility_skip/thumbnail.png",
-      "thumbnailSha256": "e7ad333be098fd385edaac4b8de5742a7ff45a87e00d0fbdd3958e8a38524056",
+      "thumbnailSha256": "e75b2aeb4886341221bd63af434685bda08368a50d04dd042a1eec99a9310d49",
       "collaborators": []
     },
     {
