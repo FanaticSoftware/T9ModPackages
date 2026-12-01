@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T17:28:03.752Z",
+  "generated": "2026-12-01T18:28:03.816Z",
   "mods": {
     "directors_cut": {
       "favorites": 267,
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 103,
+      "favorites": 104,
       "rating": {
         "count": 6,
         "average": 4.5
@@ -199,7 +199,7 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 39,
+      "favorites": 40,
       "rating": {
         "count": 6,
         "average": 4.7
@@ -227,7 +227,7 @@
       }
     },
     "custom_insertion_317c70": {
-      "favorites": 45,
+      "favorites": 46,
       "rating": {
         "count": 2,
         "average": 4.8
@@ -241,7 +241,7 @@
       }
     },
     "infinite_ammo_e8e45c": {
-      "favorites": 39,
+      "favorites": 40,
       "rating": {
         "count": 4,
         "average": 5
@@ -311,7 +311,7 @@
       }
     },
     "make_ww_great_again_e0869b": {
-      "favorites": 17,
+      "favorites": 18,
       "rating": {
         "count": 1,
         "average": 5
@@ -332,7 +332,7 @@
       }
     },
     "missing_onslaught_maps_f8798d": {
-      "favorites": 37,
+      "favorites": 38,
       "rating": {
         "count": 1,
         "average": 5
@@ -423,7 +423,7 @@
       }
     },
     "tier_v_perks_field_upgrades": {
-      "favorites": 14,
+      "favorites": 15,
       "rating": {
         "count": 1,
         "average": 5
