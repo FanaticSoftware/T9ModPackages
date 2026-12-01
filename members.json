@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T16:37:55.538Z",
+  "generated": "2026-12-01T18:37:55.387Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3408,12 +3408,6 @@
       "id": "769776489280438282",
       "name": "Incorrigible Insouciance",
       "username": "kokobutr",
-      "modder": true
-    },
-    {
-      "id": "487873534110990357",
-      "name": "Integra.sai",
-      "username": "integrasai",
       "modder": true
     },
     {
@@ -6828,6 +6822,12 @@
       "id": "785131411731513374",
       "name": "Stylx",
       "username": "stylx.0",
+      "modder": true
+    },
+    {
+      "id": "487873534110990357",
+      "name": "Subie.Sai",
+      "username": "integrasai",
       "modder": true
     },
     {
