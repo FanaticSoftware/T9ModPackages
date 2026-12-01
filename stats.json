@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T23:38:02.981Z",
+  "generated": "2026-12-01T03:28:03.218Z",
   "mods": {
     "directors_cut": {
       "favorites": 267,
@@ -276,7 +276,7 @@
       }
     },
     "weapon_mod_51daaf": {
-      "favorites": 25,
+      "favorites": 26,
       "rating": {
         "count": 8,
         "average": 4.6
