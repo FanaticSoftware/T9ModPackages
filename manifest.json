@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-09T18:30:31.974Z",
+  "generated": "2026-12-01T16:53:24.305Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1639,6 +1639,55 @@
       ],
       "thumbnail": "mod_packages/instant_pact_132539/thumbnail.png",
       "thumbnailSha256": "8e38acbb8398636e58e31e4c7f2d69b741820db07e1440c7ae996b4a2762f874",
+      "collaborators": []
+    },
+    {
+      "title": "Invisibility Skip",
+      "description": "Skip the invisibility glitch on U-Bahn and Nuketown '89. Go straight to Zombies not knowing where you are.",
+      "author": {
+        "discordName": "virtue_uk",
+        "id": "73502102319542272",
+        "name": "virtue_uk"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "703d90fb752911d7f1765773d2e67846864de87b54a6c00b2278fd851ca3d3f3",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 0,
+        "rules": "2026.09.26",
+        "summary": "clean, nothing flagged"
+      },
+      "settings": 0,
+      "tags": [
+        "Quality of Life",
+        "Onslaught"
+      ],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-01T16:53:23.929Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1577132357910143062"
+      },
+      "id": "invisibility_skip",
+      "version": "20261201-012051",
+      "file": "mod_packages/invisibility_skip/invisibility_skip-20261201-012051.cwm",
+      "size": 1035190,
+      "sha256": "35416ca34e84861fda95580474fb19d7353e4502edb01c160517e8b8e531e79a",
+      "history": [
+        {
+          "version": "20261201-012051",
+          "changelog": "",
+          "published": "2026-12-01T16:53:23.929Z"
+        }
+      ],
+      "thumbnail": "mod_packages/invisibility_skip/thumbnail.png",
+      "thumbnailSha256": "e7ad333be098fd385edaac4b8de5742a7ff45a87e00d0fbdd3958e8a38524056",
       "collaborators": []
     },
     {
