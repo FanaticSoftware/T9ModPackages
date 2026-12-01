@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-11-09T18:30:37.805Z",
+  "generated": "2026-12-01T16:53:31.549Z",
   "notices": [
+    {
+      "key": "738bdd64fb51744b7771f0028a956c4523f0281f34b85c1ea8c3e9f6dc993528",
+      "status": "approved",
+      "mod": "Invisibility Skip",
+      "id": "invisibility_skip",
+      "version": "20261201-012051",
+      "progression": "off",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-01T16:53:31.277Z"
+    },
     {
       "key": "8eec44f86fd4241236086fdde5b89a59b45944b215c503364b52075babc74566",
       "status": "approved",
@@ -2096,16 +2107,6 @@
       "reason": "**Oryxs Middle Orb** (@tech_wave) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T04:21:48.327Z"
-    },
-    {
-      "key": "899182dc657dfbd0d8e2f2d1a40b399a8a1c6e961a6389d04af6bdaa29454e36",
-      "status": "rejected",
-      "mod": "Fun mod to chill",
-      "id": "mod_menu_796e25",
-      "version": "20260926-191320",
-      "reason": "Please read the rules to make mods",
-      "by": "saintvertigo",
-      "at": "2026-09-26T23:56:36.959Z"
     }
   ]
 }
