@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T19:37:55.337Z",
+  "generated": "2026-12-01T21:37:55.521Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1929,12 +1929,6 @@
       "modder": true
     },
     {
-      "id": "784627684322967564",
-      "name": "Default",
-      "username": "error70l",
-      "modder": true
-    },
-    {
       "id": "717681146481082368",
       "name": "Deleted",
       "username": "qnotfreq",
@@ -1992,6 +1986,12 @@
       "id": "596766936268931073",
       "name": "Deyfold",
       "username": "mystic_deyfold",
+      "modder": true
+    },
+    {
+      "id": "1403600124428685342",
+      "name": "Deznutz69",
+      "username": "deznutz690621",
       "modder": true
     },
     {
