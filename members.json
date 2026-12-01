@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T01:37:55.147Z",
+  "generated": "2026-12-01T04:37:55.407Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4854,6 +4854,12 @@
       "id": "884132499943489556",
       "name": "MirandaCat",
       "username": "cinna28",
+      "modder": true
+    },
+    {
+      "id": "326439849705865246",
+      "name": "miranha zombies",
+      "username": "miranhaextreme",
       "modder": true
     },
     {
