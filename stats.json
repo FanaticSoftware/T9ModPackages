@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T17:58:04.961Z",
+  "generated": "2026-12-02T20:58:05.071Z",
   "mods": {
     "directors_cut": {
       "favorites": 268,
@@ -115,7 +115,7 @@
       }
     },
     "start_with_chrysal_456002": {
-      "favorites": 118,
+      "favorites": 119,
       "rating": {
         "count": 13,
         "average": 5
@@ -276,14 +276,14 @@
       }
     },
     "weapon_mod_51daaf": {
-      "favorites": 26,
+      "favorites": 27,
       "rating": {
         "count": 8,
         "average": 4.6
       }
     },
     "starting_room_9e62af": {
-      "favorites": 24,
+      "favorites": 25,
       "rating": {
         "count": 1,
         "average": 5
@@ -297,7 +297,7 @@
       }
     },
     "prepatch_version_of_deadwire_73748a": {
-      "favorites": 14,
+      "favorites": 15,
       "rating": {
         "count": 0,
         "average": 0
@@ -395,7 +395,7 @@
       }
     },
     "the_armory_a1b2c3": {
-      "favorites": 19,
+      "favorites": 20,
       "rating": {
         "count": 0,
         "average": 0
@@ -444,7 +444,7 @@
       }
     },
     "the_ballistics_lab_752ac7": {
-      "favorites": 3,
+      "favorites": 4,
       "rating": {
         "count": 0,
         "average": 0
