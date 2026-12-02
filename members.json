@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T02:37:55.276Z",
+  "generated": "2026-12-02T03:37:55.375Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -5127,6 +5127,12 @@
       "modder": true
     },
     {
+      "id": "1417690675192922174",
+      "name": "NBJ Zombie",
+      "username": "victor_molina06",
+      "modder": true
+    },
+    {
       "id": "782258548688027719",
       "name": "nbowser22",
       "username": "nbowser22",
@@ -8076,12 +8082,6 @@
       "id": "1082740298305773679",
       "name": "zombiefyd.",
       "username": "zombiefyd.",
-      "modder": true
-    },
-    {
-      "id": "1417690675192922174",
-      "name": "Zombii-killer06",
-      "username": "victor_molina06",
       "modder": true
     },
     {
