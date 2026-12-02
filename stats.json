@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T22:08:04.023Z",
+  "generated": "2026-12-02T05:48:04.382Z",
   "mods": {
     "directors_cut": {
-      "favorites": 267,
+      "favorites": 268,
       "rating": {
         "count": 22,
         "average": 5
@@ -108,7 +108,7 @@
       }
     },
     "custom_mutations_dc3d6f": {
-      "favorites": 119,
+      "favorites": 120,
       "rating": {
         "count": 18,
         "average": 3.1
@@ -423,7 +423,7 @@
       }
     },
     "tier_v_perks_field_upgrades": {
-      "favorites": 15,
+      "favorites": 16,
       "rating": {
         "count": 1,
         "average": 5
