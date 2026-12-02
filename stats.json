@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T20:58:05.071Z",
+  "generated": "2026-12-02T21:08:05.079Z",
   "mods": {
     "directors_cut": {
-      "favorites": 268,
+      "favorites": 269,
       "rating": {
         "count": 22,
         "average": 5
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 104,
+      "favorites": 105,
       "rating": {
         "count": 6,
         "average": 4.5
@@ -87,14 +87,14 @@
       }
     },
     "gun_game_wip": {
-      "favorites": 68,
+      "favorites": 69,
       "rating": {
         "count": 8,
         "average": 3.6
       }
     },
     "coop_spawnrate_fix_d47076": {
-      "favorites": 23,
+      "favorites": 24,
       "rating": {
         "count": 4,
         "average": 5
@@ -192,21 +192,21 @@
       }
     },
     "starting_round_d65f71": {
-      "favorites": 21,
+      "favorites": 22,
       "rating": {
         "count": 2,
         "average": 5
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 40,
+      "favorites": 41,
       "rating": {
         "count": 6,
         "average": 4.7
       }
     },
     "forsaken_spawn_room_a26fbe": {
-      "favorites": 13,
+      "favorites": 14,
       "rating": {
         "count": 2,
         "average": 5
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 72,
+      "favorites": 73,
       "rating": {
         "count": 4,
         "average": 4.9
@@ -241,7 +241,7 @@
       }
     },
     "infinite_ammo_e8e45c": {
-      "favorites": 40,
+      "favorites": 41,
       "rating": {
         "count": 4,
         "average": 5
@@ -311,7 +311,7 @@
       }
     },
     "make_ww_great_again_e0869b": {
-      "favorites": 18,
+      "favorites": 19,
       "rating": {
         "count": 1,
         "average": 5
@@ -374,7 +374,7 @@
       }
     },
     "rouge_run_87efcf": {
-      "favorites": 21,
+      "favorites": 22,
       "rating": {
         "count": 3,
         "average": 5
@@ -409,7 +409,7 @@
       }
     },
     "doa3_all_fates_on_start": {
-      "favorites": 12,
+      "favorites": 13,
       "rating": {
         "count": 6,
         "average": 4.3
@@ -423,7 +423,7 @@
       }
     },
     "tier_v_perks_field_upgrades": {
-      "favorites": 16,
+      "favorites": 17,
       "rating": {
         "count": 1,
         "average": 5
@@ -437,7 +437,7 @@
       }
     },
     "zm_shield_bd67bd": {
-      "favorites": 9,
+      "favorites": 10,
       "rating": {
         "count": 0,
         "average": 0
@@ -451,7 +451,7 @@
       }
     },
     "pre_patch_weapons_6e4cf2": {
-      "favorites": 8,
+      "favorites": 9,
       "rating": {
         "count": 0,
         "average": 0
