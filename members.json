@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T01:37:55.654Z",
+  "generated": "2026-12-03T02:37:55.508Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -7342,7 +7342,7 @@
     },
     {
       "id": "627310420478132225",
-      "name": "ttv/NikoStreamsVT (Streaming rn)",
+      "name": "ttv/NikoStreamsVT",
       "username": "nikostreamsvt",
       "modder": true
     },
