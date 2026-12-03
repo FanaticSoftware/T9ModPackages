@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T07:37:55.710Z",
+  "generated": "2026-12-03T11:37:55.855Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4002,6 +4002,12 @@
       "id": "707807728919248966",
       "name": "Kay",
       "username": "votecompetitivemodee",
+      "modder": true
+    },
+    {
+      "id": "1525593689492291614",
+      "name": "Keep it P",
+      "username": "jameskarolyi.",
       "modder": true
     },
     {
