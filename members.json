@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T22:35:41.983Z",
+  "generated": "2026-12-04T00:37:55.757Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -60,6 +60,12 @@
       "id": "121697949813178370",
       "name": ".🍁",
       "username": ".nikita420",
+      "modder": true
+    },
+    {
+      "id": "1119675106143244399",
+      "name": ".EYN | 愛",
+      "username": "eyn_99",
       "modder": true
     },
     {
@@ -8298,12 +8304,6 @@
       "id": "508927785473933313",
       "name": "孙清",
       "username": "sunqing8054",
-      "modder": true
-    },
-    {
-      "id": "1119675106143244399",
-      "name": "愛 | EYN",
-      "username": "eyn_99",
       "modder": true
     },
     {
