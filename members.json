@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T02:37:55.582Z",
+  "generated": "2026-12-04T03:37:56.032Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4977,12 +4977,6 @@
       "modder": true
     },
     {
-      "id": "1146498606661115914",
-      "name": "monogaw",
-      "username": "gaw29877_692851",
-      "modder": true
-    },
-    {
       "id": "614145236876132382",
       "name": "Mordecai",
       "username": "yaboiplux",
@@ -6226,7 +6220,7 @@
     },
     {
       "id": "343287756270731264",
-      "name": "S IGuess",
+      "name": "S IGuess (Jolly)",
       "username": "siguess420",
       "modder": true
     },
@@ -8292,6 +8286,12 @@
       "id": "339088954764558337",
       "name": "五Red Kratos八",
       "username": "supermr.alexis",
+      "modder": true
+    },
+    {
+      "id": "1146498606661115914",
+      "name": "五月星期一",
+      "username": "gaw29877_692851",
       "modder": true
     },
     {
