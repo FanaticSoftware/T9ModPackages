@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T03:37:56.157Z",
+  "generated": "2026-12-05T07:37:56.042Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -168,6 +168,12 @@
       "id": "414558788092428299",
       "name": "=(RoyalDisease)=",
       "username": "dangerousprops",
+      "modder": true
+    },
+    {
+      "id": "1471936530384687116",
+      "name": "⋆⁺₊⋆BySnozi⋆⁺₊⋆",
+      "username": "bysnozi",
       "modder": true
     },
     {
@@ -611,7 +617,7 @@
     {
       "id": "447464196192600084",
       "name": "Āmōs",
-      "username": "venenzuela",
+      "username": "mexchango",
       "modder": true
     },
     {
