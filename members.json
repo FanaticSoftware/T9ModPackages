@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T08:37:56.067Z",
+  "generated": "2026-12-05T09:37:55.883Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -7656,6 +7656,12 @@
       "id": "322861410805612544",
       "name": "Vxaen (Vuh-Zain)",
       "username": "vxaen",
+      "modder": true
+    },
+    {
+      "id": "978142332761305170",
+      "name": "𝐕µ𝐤𝐡ð 🜏",
+      "username": "vukho",
       "modder": true
     },
     {
