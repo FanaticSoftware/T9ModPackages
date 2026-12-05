@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T09:37:55.883Z",
+  "generated": "2026-12-05T13:37:56.366Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3018,12 +3018,6 @@
       "id": "949043171692802068",
       "name": "Goldy Laranda",
       "username": "goldylaranda",
-      "modder": true
-    },
-    {
-      "id": "624902080754352138",
-      "name": "gone",
-      "username": "psychoful",
       "modder": true
     },
     {
