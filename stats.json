@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T06:38:07.466Z",
+  "generated": "2026-12-05T06:48:07.533Z",
   "mods": {
     "directors_cut": {
       "favorites": 269,
@@ -199,14 +199,14 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 41,
+      "favorites": 42,
       "rating": {
         "count": 6,
         "average": 4.7
       }
     },
     "forsaken_spawn_room_a26fbe": {
-      "favorites": 14,
+      "favorites": 15,
       "rating": {
         "count": 2,
         "average": 5
