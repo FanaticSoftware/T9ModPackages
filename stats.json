@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T06:48:07.533Z",
+  "generated": "2026-12-05T06:58:07.513Z",
   "mods": {
     "directors_cut": {
       "favorites": 269,
@@ -423,7 +423,7 @@
       }
     },
     "tier_v_perks_field_upgrades": {
-      "favorites": 17,
+      "favorites": 18,
       "rating": {
         "count": 1,
         "average": 5
