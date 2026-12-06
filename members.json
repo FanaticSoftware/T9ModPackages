@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T19:37:56.637Z",
+  "generated": "2026-12-06T03:37:56.012Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -2646,6 +2646,12 @@
       "id": "708463764433010790",
       "name": "Fl3xoo",
       "username": "_hrtfelt.",
+      "modder": true
+    },
+    {
+      "id": "1394822941891625080",
+      "name": "flashlight",
+      "username": "theflashlightsoff",
       "modder": true
     },
     {
