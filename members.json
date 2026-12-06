@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-06T13:25:01.922Z",
+  "generated": "2026-12-06T15:25:01.979Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1749,6 +1749,12 @@
       "modder": true
     },
     {
+      "id": "579766029396475924",
+      "name": "cris_eduard",
+      "username": "cr15t14n_3du4rd",
+      "modder": true
+    },
+    {
       "id": "936667791573008494",
       "name": "Criticz",
       "username": "criticzzz",
@@ -2260,7 +2266,7 @@
     },
     {
       "id": "1473798649229213903",
-      "name": "DUE",
+      "name": "due",
       "username": "damon022648",
       "modder": true
     },
@@ -6576,6 +6582,12 @@
       "id": "1032513362933854259",
       "name": "SKILLZ1 GAMING",
       "username": "youtube.skillz",
+      "modder": true
+    },
+    {
+      "id": "171682946896363520",
+      "name": "Skorm",
+      "username": "skormory",
       "modder": true
     },
     {
