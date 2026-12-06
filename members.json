@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-06T03:37:56.012Z",
+  "generated": "2026-12-06T03:58:27.210Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1413,12 +1413,6 @@
       "modder": true
     },
     {
-      "id": "843995275777671199",
-      "name": "Cat Claus",
-      "username": "zackattack139210",
-      "modder": true
-    },
-    {
       "id": "570470654684692480",
       "name": "CausticDeagle",
       "username": "causticdeagle",
@@ -2358,6 +2352,12 @@
       "id": "1121836430042341497",
       "name": "Elfermier_69",
       "username": "fermier69_",
+      "modder": true
+    },
+    {
+      "id": "546905906605195325",
+      "name": "Elfmo",
+      "username": ".3lm0",
       "modder": true
     },
     {
@@ -7113,12 +7113,6 @@
       "modder": true
     },
     {
-      "id": "1344710544178806874",
-      "name": "TheBizNizz",
-      "username": "thebiznizz",
-      "modder": true
-    },
-    {
       "id": "1357474106874007742",
       "name": "thechipnpin2016",
       "username": "thechipnpin2016",
@@ -7308,12 +7302,6 @@
       "id": "594420944500686848",
       "name": "ToxicAtomic",
       "username": "toxicatomic",
-      "modder": true
-    },
-    {
-      "id": "546905906605195325",
-      "name": "Trash Can",
-      "username": ".3lm0",
       "modder": true
     },
     {
