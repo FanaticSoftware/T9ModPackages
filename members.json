@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-06T19:25:02.018Z",
+  "generated": "2026-12-06T20:25:02.055Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -732,12 +732,6 @@
       "id": "308720355206496256",
       "name": "Armin_00",
       "username": "armin_00",
-      "modder": true
-    },
-    {
-      "id": "1357131532363366591",
-      "name": "Armz_tvrr_0107",
-      "username": "tzr_lolo",
       "modder": true
     },
     {
@@ -1851,6 +1845,12 @@
       "modder": true
     },
     {
+      "id": "499927072236503040",
+      "name": "DanP142",
+      "username": "danp142",
+      "modder": true
+    },
+    {
       "id": "486005474290958365",
       "name": "darimary",
       "username": "darimary136",
@@ -2571,6 +2571,12 @@
       "modder": true
     },
     {
+      "id": "1436039917796069501",
+      "name": "FandomOfGuts",
+      "username": "therizzler_god.",
+      "modder": true
+    },
+    {
       "id": "251984865526939649",
       "name": "FatalFoe",
       "username": "fatalfoe",
@@ -3252,12 +3258,6 @@
       "id": "1301130785603981337",
       "name": "horizon",
       "username": "horizon.1.",
-      "modder": true
-    },
-    {
-      "id": "1436039917796069501",
-      "name": "Horsse rider",
-      "username": "therizzler_god.",
       "modder": true
     },
     {
@@ -4536,6 +4536,12 @@
       "id": "177588895335186432",
       "name": "Loki",
       "username": "loki115",
+      "modder": true
+    },
+    {
+      "id": "1357131532363366591",
+      "name": "Lolo_tzrrrr",
+      "username": "tzr_lolo",
       "modder": true
     },
     {
