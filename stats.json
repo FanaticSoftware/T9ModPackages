@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T07:55:02.460Z",
+  "generated": "2026-12-07T11:15:02.647Z",
   "mods": {
     "directors_cut": {
       "favorites": 272,
@@ -171,7 +171,7 @@
       }
     },
     "test_lot_of_health_eb14c2": {
-      "favorites": 63,
+      "favorites": 62,
       "rating": {
         "count": 7,
         "average": 4.4
