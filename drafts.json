@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-25T04:37:53.986Z",
+  "generated": "2026-12-07T01:25:01.769Z",
   "drafts": [
     {
       "id": "1_e59066",
@@ -96,17 +96,6 @@
       "collaboratorNames": {
         "1143908856276189236": "BBQ"
       }
-    },
-    {
-      "id": "cold_war_a4f91b",
-      "title": "Cold war",
-      "author": {
-        "id": "893770861121765437",
-        "name": "lucasvem"
-      },
-      "collaborators": [],
-      "claimed": "2026-11-07T01:20:05.072Z",
-      "updated": "2026-11-07T01:20:05.072Z"
     },
     {
       "id": "director",
