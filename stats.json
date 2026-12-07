@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T02:05:02.156Z",
+  "generated": "2026-12-07T03:45:02.202Z",
   "mods": {
     "directors_cut": {
       "favorites": 272,
@@ -87,7 +87,7 @@
       }
     },
     "gun_game_wip": {
-      "favorites": 69,
+      "favorites": 68,
       "rating": {
         "count": 8,
         "average": 3.6
@@ -108,7 +108,7 @@
       }
     },
     "custom_mutations_dc3d6f": {
-      "favorites": 120,
+      "favorites": 121,
       "rating": {
         "count": 18,
         "average": 3.1
@@ -150,7 +150,7 @@
       }
     },
     "chaos_478629": {
-      "favorites": 47,
+      "favorites": 48,
       "rating": {
         "count": 6,
         "average": 4.3
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 73,
+      "favorites": 74,
       "rating": {
         "count": 4,
         "average": 4.9
@@ -311,7 +311,7 @@
       }
     },
     "make_ww_great_again_e0869b": {
-      "favorites": 22,
+      "favorites": 23,
       "rating": {
         "count": 1,
         "average": 5
@@ -339,7 +339,7 @@
       }
     },
     "horror_mode_1b2e66": {
-      "favorites": 20,
+      "favorites": 21,
       "rating": {
         "count": 2,
         "average": 5
@@ -353,7 +353,7 @@
       }
     },
     "camo_changer_f68027": {
-      "favorites": 47,
+      "favorites": 48,
       "rating": {
         "count": 2,
         "average": 5
