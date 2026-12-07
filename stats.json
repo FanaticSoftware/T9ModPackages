@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-06T15:45:01.874Z",
+  "generated": "2026-12-07T01:55:02.156Z",
   "mods": {
     "directors_cut": {
-      "favorites": 271,
+      "favorites": 272,
       "rating": {
         "count": 22,
         "average": 5
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 181,
+      "favorites": 182,
       "rating": {
         "count": 21,
         "average": 4.9
@@ -38,7 +38,7 @@
       }
     },
     "zm_classic": {
-      "favorites": 587,
+      "favorites": 588,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -122,7 +122,7 @@
       }
     },
     "hide_hud_24d1a2": {
-      "favorites": 45,
+      "favorites": 46,
       "rating": {
         "count": 5,
         "average": 4.1
@@ -171,7 +171,7 @@
       }
     },
     "test_lot_of_health_eb14c2": {
-      "favorites": 62,
+      "favorites": 63,
       "rating": {
         "count": 7,
         "average": 4.4
@@ -311,7 +311,7 @@
       }
     },
     "make_ww_great_again_e0869b": {
-      "favorites": 21,
+      "favorites": 22,
       "rating": {
         "count": 1,
         "average": 5
