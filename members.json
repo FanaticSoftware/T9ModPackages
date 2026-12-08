@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T21:15:33.219Z",
+  "generated": "2026-12-08T02:38:46.939Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -7842,6 +7842,12 @@
       "id": "612282361849184270",
       "name": "wintertime",
       "username": "idolistic",
+      "modder": true
+    },
+    {
+      "id": "431567114986586113",
+      "name": "WiseWarWolf",
+      "username": "wisewarwolf",
       "modder": true
     },
     {
