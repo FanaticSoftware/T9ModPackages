@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T11:38:47.182Z",
+  "generated": "2026-12-08T12:38:47.493Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -5928,6 +5928,12 @@
       "id": "989629031316078642",
       "name": "raiden_5071",
       "username": "raiden_5071",
+      "modder": true
+    },
+    {
+      "id": "453713483339399170",
+      "name": "RaK",
+      "username": "i0v",
       "modder": true
     },
     {
