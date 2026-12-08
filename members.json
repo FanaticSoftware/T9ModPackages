@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T19:25:02.379Z",
+  "generated": "2026-12-07T21:15:33.219Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3645,6 +3645,12 @@
       "modder": true
     },
     {
+      "id": "676795265524695070",
+      "name": "jane",
+      "username": "jerkyjackie",
+      "modder": true
+    },
+    {
       "id": "942477626180776057",
       "name": "JASON",
       "username": "jasxxn",
@@ -6256,7 +6262,7 @@
     },
     {
       "id": "851644973614235670",
-      "name": "s",
+      "name": "S",
       "username": "qoa",
       "modder": true
     },
@@ -6588,6 +6594,12 @@
       "id": "302385354088906752",
       "name": "Skerdoink",
       "username": "skardii",
+      "modder": true
+    },
+    {
+      "id": "653662947171762176",
+      "name": "Skiler",
+      "username": "skilerkiller5053",
       "modder": true
     },
     {
@@ -7396,7 +7408,7 @@
     },
     {
       "id": "627310420478132225",
-      "name": "ttv/NikoStreamsVT (streaming)",
+      "name": "ttv/NikoStreamsVT",
       "username": "nikostreamsvt",
       "modder": true
     },
