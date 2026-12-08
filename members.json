@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T21:38:47.240Z",
+  "generated": "2026-12-08T22:38:47.347Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3966,6 +3966,12 @@
       "id": "929804090802855957",
       "name": "justinc990(nvc)",
       "username": "justinc990",
+      "modder": true
+    },
+    {
+      "id": "196185157840011264",
+      "name": "k",
+      "username": "divity.",
       "modder": true
     },
     {
