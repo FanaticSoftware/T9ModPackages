@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T18:18:47.553Z",
+  "generated": "2026-12-08T18:28:47.359Z",
   "mods": {
     "directors_cut": {
       "favorites": 272,
@@ -10,7 +10,7 @@
       }
     },
     "boss_rush": {
-      "favorites": 110,
+      "favorites": 111,
       "rating": {
         "count": 14,
         "average": 4.8
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 182,
+      "favorites": 183,
       "rating": {
         "count": 21,
         "average": 4.9
@@ -136,7 +136,7 @@
       }
     },
     "4_player_onslaught_test_1048f4": {
-      "favorites": 25,
+      "favorites": 26,
       "rating": {
         "count": 4,
         "average": 4
