@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T18:38:47.160Z",
+  "generated": "2026-12-08T19:38:47.485Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4968,12 +4968,6 @@
       "id": "318171311056617492",
       "name": "Missing_Textures",
       "username": "missingtextures",
-      "modder": true
-    },
-    {
-      "id": "379665800849784842",
-      "name": "Mist",
-      "username": "cod4x",
       "modder": true
     },
     {
