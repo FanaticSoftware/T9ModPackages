@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T02:38:46.939Z",
+  "generated": "2026-12-08T05:38:47.142Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4260,6 +4260,12 @@
       "id": "604852672620920853",
       "name": "KurtisGaming37",
       "username": "kurtisgaming37",
+      "modder": true
+    },
+    {
+      "id": "1328827167395807306",
+      "name": "KushDevil240",
+      "username": "kushdevil240_59709",
       "modder": true
     },
     {
