@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T00:38:47.696Z",
+  "generated": "2026-12-09T07:48:48.059Z",
   "mods": {
     "directors_cut": {
       "favorites": 272,
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 183,
+      "favorites": 184,
       "rating": {
         "count": 21,
         "average": 4.9
@@ -45,7 +45,7 @@
       }
     },
     "aetheria": {
-      "favorites": 102,
+      "favorites": 103,
       "rating": {
         "count": 12,
         "average": 4.7
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 74,
+      "favorites": 75,
       "rating": {
         "count": 4,
         "average": 4.9
