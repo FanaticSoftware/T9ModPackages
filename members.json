@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T20:38:47.322Z",
+  "generated": "2026-12-10T22:38:47.377Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4932,12 +4932,6 @@
       "id": "353463395468443649",
       "name": "miles",
       "username": "milesben2002",
-      "modder": true
-    },
-    {
-      "id": "949450740307460097",
-      "name": "MilkyDuds",
-      "username": "ruok.huzz",
       "modder": true
     },
     {
