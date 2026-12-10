@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T16:38:47.677Z",
+  "generated": "2026-12-10T18:38:47.413Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3420,6 +3420,12 @@
       "id": "1047701815975755827",
       "name": "Idkatp271",
       "username": "idkatp271",
+      "modder": true
+    },
+    {
+      "id": "1216447121297899612",
+      "name": "IhateGoogle",
+      "username": "bordermatadorthe3rd",
       "modder": true
     },
     {
