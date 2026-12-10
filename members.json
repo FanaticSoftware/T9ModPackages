@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T01:38:47.477Z",
+  "generated": "2026-12-10T02:38:47.231Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -2832,12 +2832,6 @@
       "id": "1286754850410987546",
       "name": "GamerMayCry2",
       "username": "gamermaycry2",
-      "modder": true
-    },
-    {
-      "id": "671663729611374603",
-      "name": "GamesRest",
-      "username": "gamerest",
       "modder": true
     },
     {
