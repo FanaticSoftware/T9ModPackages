@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T15:28:49.486Z",
+  "generated": "2026-12-10T16:38:49.404Z",
   "mods": {
     "directors_cut": {
-      "favorites": 273,
+      "favorites": 274,
       "rating": {
         "count": 22,
         "average": 5
@@ -206,7 +206,7 @@
       }
     },
     "forsaken_spawn_room_a26fbe": {
-      "favorites": 15,
+      "favorites": 16,
       "rating": {
         "count": 2,
         "average": 5
@@ -451,7 +451,7 @@
       }
     },
     "pre_patch_weapons_6e4cf2": {
-      "favorites": 10,
+      "favorites": 11,
       "rating": {
         "count": 0,
         "average": 0
