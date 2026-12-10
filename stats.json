@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T01:58:48.940Z",
+  "generated": "2026-12-10T04:18:48.817Z",
   "mods": {
     "directors_cut": {
       "favorites": 272,
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 184,
+      "favorites": 185,
       "rating": {
         "count": 21,
         "average": 4.9
@@ -108,7 +108,7 @@
       }
     },
     "custom_mutations_dc3d6f": {
-      "favorites": 121,
+      "favorites": 122,
       "rating": {
         "count": 18,
         "average": 3.1
