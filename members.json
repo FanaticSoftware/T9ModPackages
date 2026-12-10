@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T10:38:47.386Z",
+  "generated": "2026-12-10T14:38:52.500Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -7596,6 +7596,12 @@
       "id": "395742493775495199",
       "name": "VadersOtherSon",
       "username": "vadersotherson",
+      "modder": true
+    },
+    {
+      "id": "1308909496302702688",
+      "name": "Val die große motte 𓆦",
+      "username": "valentinvs",
       "modder": true
     },
     {
