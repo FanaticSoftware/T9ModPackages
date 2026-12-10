@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T23:38:47.486Z",
+  "generated": "2026-12-10T00:38:47.132Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1140,6 +1140,12 @@
       "id": "1420138885727387709",
       "name": "boilerboy",
       "username": "isochoric",
+      "modder": true
+    },
+    {
+      "id": "802024497203904523",
+      "name": "bombo",
+      "username": "gabet3272",
       "modder": true
     },
     {
