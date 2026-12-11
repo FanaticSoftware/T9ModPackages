@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-11T02:38:47.467Z",
+  "generated": "2026-12-11T05:38:47.970Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -2850,12 +2850,6 @@
       "id": "281457707637276672",
       "name": "Gb stevo",
       "username": "gbstevo",
-      "modder": true
-    },
-    {
-      "id": "689860660133494785",
-      "name": "Ge'off kigglis",
-      "username": "xev50",
       "modder": true
     },
     {
@@ -7932,6 +7926,12 @@
       "id": "321241827451731970",
       "name": "xDesyre",
       "username": "xdesyre",
+      "modder": true
+    },
+    {
+      "id": "689860660133494785",
+      "name": "Xev",
+      "username": "xev50",
       "modder": true
     },
     {
