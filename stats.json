@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T06:08:51.058Z",
+  "generated": "2026-12-12T06:18:51.136Z",
   "mods": {
     "directors_cut": {
       "favorites": 274,
@@ -199,7 +199,7 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 43,
+      "favorites": 44,
       "rating": {
         "count": 6,
         "average": 4.7
@@ -353,7 +353,7 @@
       }
     },
     "camo_changer_f68027": {
-      "favorites": 49,
+      "favorites": 50,
       "rating": {
         "count": 2,
         "average": 5
