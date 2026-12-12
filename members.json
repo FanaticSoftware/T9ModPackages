@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T02:38:47.692Z",
+  "generated": "2026-12-12T03:38:47.657Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -2076,6 +2076,12 @@
       "id": "715706306077655082",
       "name": "DISARONNO DEX",
       "username": "ya_boi_dex",
+      "modder": true
+    },
+    {
+      "id": "1139657109902999712",
+      "name": "djay",
+      "username": "ybgdjay",
       "modder": true
     },
     {
