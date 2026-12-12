@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T06:18:51.136Z",
+  "generated": "2026-12-12T09:08:51.078Z",
   "mods": {
     "directors_cut": {
       "favorites": 274,
@@ -248,7 +248,7 @@
       }
     },
     "classic_point_system_cc5eb4": {
-      "favorites": 24,
+      "favorites": 25,
       "rating": {
         "count": 2,
         "average": 2.8
