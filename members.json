@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T23:38:47.832Z",
+  "generated": "2026-12-13T03:38:47.911Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -5769,6 +5769,12 @@
       "modder": true
     },
     {
+      "id": "640707448826494976",
+      "name": "Pinky",
+      "username": "pinky05438",
+      "modder": true
+    },
+    {
       "id": "301384465639276555",
       "name": "Pizzayumyum",
       "username": "pizzayumyum",
@@ -7426,7 +7432,7 @@
     },
     {
       "id": "627310420478132225",
-      "name": "ttv/NikoStreamsVT",
+      "name": "ttv/NikoStreamsVT (streaming)",
       "username": "nikostreamsvt",
       "modder": true
     },
