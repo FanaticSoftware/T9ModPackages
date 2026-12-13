@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T14:38:48.077Z",
+  "generated": "2026-12-13T16:38:48.269Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -5805,12 +5805,6 @@
       "modder": true
     },
     {
-      "id": "690354794241720411",
-      "name": "Pop that Pussy P1nk",
-      "username": "coatedwave",
-      "modder": true
-    },
-    {
       "id": "1351880398010978354",
       "name": "popernumber1_",
       "username": "popernumber1_",
@@ -6996,6 +6990,12 @@
       "id": "1419411759487389851",
       "name": "Śūnyatā",
       "username": "silentheartcoldhouse",
+      "modder": true
+    },
+    {
+      "id": "690354794241720411",
+      "name": "Super Money Man",
+      "username": "coatedwave",
       "modder": true
     },
     {
