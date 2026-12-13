@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T18:04:27.600Z",
+  "generated": "2026-12-13T12:43:43.105Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -140,6 +140,67 @@
       ],
       "thumbnail": "mod_packages/aetheria/thumbnail.png",
       "thumbnailSha256": "ccbb3e6d720320aaf7ebcb9bf1184866218586eb982161a99e1c1b9769a0bfbf",
+      "collaborators": []
+    },
+    {
+      "title": "Grounded Zombies",
+      "description": "Grounded Zombies :\n\nA classic \"Boots on the Ground\" gameplay overhaul designed to bring back the slower, deadlier pacing of old-school Zombies without removing the HUD.\n\nFeatures:\n• No Sliding: Sliding is completely disabled for all players.\n• Grounded Pacing (80% Speed): Both player movement speed and zombie animation/movement rates are reduced to 80% for tighter, more tactical positioning.\n• Deadlier Zombies (3-Hit Down): Enemy melee damage is doubled (2.0x, capped at 55 damage per hit), guaranteeing a classic 3-hit down without armor or Jugger-Nog.\n• Full : Works on both Round-Based maps and Outbreak.\n\n(Note for moderators: This mod strictly increases difficulty and adds no XP exploits, cheats, or unfair advantages—intended for progression-enabled private/solo play.)",
+      "author": {
+        "discordName": "valentinvs",
+        "id": "1308909496302702688",
+        "name": "VALENTINVS"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "ec1521fe14ccb0deea5a346c39406d1bc549cd95d028dab17c5a81f9c164a7d4",
+      "scan": {
+        "critical": 0,
+        "high": 2,
+        "low": 0,
+        "medium": 0,
+        "rules": "2026.09.26",
+        "summary": "2 high"
+      },
+      "settings": 0,
+      "tags": [
+        "Gameplay Overhaul",
+        "Difficulty",
+        "Challenge / Custom Rules",
+        "Zombies / AI",
+        "Player Health / Downs",
+        "Round-Based Maps",
+        "Die Maschine",
+        "Firebase Z",
+        "Mauer der Toten",
+        "Forsaken",
+        "Outbreak",
+        "Onslaught",
+        "Hard",
+        "Solo",
+        "Co-op"
+      ],
+      "changelog": "",
+      "highAlerts": [],
+      "approved": {
+        "by": "saintvertigo",
+        "byId": "684408486456852481",
+        "at": "2026-12-13T12:43:42.677Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1581628916135886996"
+      },
+      "id": "boots_on_the_ground_a8498b",
+      "version": "20261213-110838",
+      "file": "mod_packages/boots_on_the_ground_a8498b/boots_on_the_ground_a8498b-20261213-110838.cwm",
+      "size": 114246,
+      "sha256": "935a6340e60d136d358bcfb61b1b9e3091b48412783327e1b1dda93d8fbe2dd6",
+      "history": [
+        {
+          "version": "20261213-110838",
+          "changelog": "",
+          "published": "2026-12-13T12:43:42.677Z"
+        }
+      ],
+      "thumbnail": "mod_packages/boots_on_the_ground_a8498b/thumbnail.png",
+      "thumbnailSha256": "0ecd42fc850daa16938c9ed483ad2b37ff769b420e9eef6565efd20f2422c8ce",
       "collaborators": []
     },
     {
