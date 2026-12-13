@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T20:38:47.997Z",
+  "generated": "2026-12-13T22:38:48.169Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1668,6 +1668,12 @@
       "id": "837202529804091402",
       "name": "CorruptNyx",
       "username": "corruptnyx",
+      "modder": true
+    },
+    {
+      "id": "1182748810225668178",
+      "name": "costretto phonk",
+      "username": "sammaundici_73921",
       "modder": true
     },
     {
@@ -4587,12 +4593,6 @@
       "modder": true
     },
     {
-      "id": "644864434657034243",
-      "name": "Lt. Cheeseburger",
-      "username": "ltcheeseburger",
-      "modder": true
-    },
-    {
       "id": "211169258095247360",
       "name": "Luisete2105",
       "username": "luisete2105",
@@ -6336,12 +6336,6 @@
       "id": "1320208019245764658",
       "name": "saltneymafia",
       "username": "vincemasuka_33948",
-      "modder": true
-    },
-    {
-      "id": "1182748810225668178",
-      "name": "Sam_ma11",
-      "username": "sammaundici_73921",
       "modder": true
     },
     {
