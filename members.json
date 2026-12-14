@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T19:38:48.502Z",
+  "generated": "2026-12-14T21:38:48.259Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4251,6 +4251,12 @@
       "modder": true
     },
     {
+      "id": "538799409819811854",
+      "name": "KT",
+      "username": "kt4gaming",
+      "modder": true
+    },
+    {
       "id": "1518216777471889418",
       "name": "Kukurin G2 Best",
       "username": "kukuring2best",
@@ -6576,12 +6582,6 @@
       "id": "623281716835909644",
       "name": "Siricuticus",
       "username": "bi3lg4m3r",
-      "modder": true
-    },
-    {
-      "id": "732775925745188936",
-      "name": "SirQ7oy",
-      "username": "orcy25",
       "modder": true
     },
     {
