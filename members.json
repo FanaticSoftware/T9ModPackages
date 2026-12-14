@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T16:38:48.523Z",
+  "generated": "2026-12-14T18:38:48.515Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -138,6 +138,12 @@
       "id": "299956175124824072",
       "name": "【ｘＳｉｍｏｎｘ】",
       "username": "xsimonx",
+      "modder": true
+    },
+    {
+      "id": "188047951896117248",
+      "name": "@brad_lesh",
+      "username": "brad_.",
       "modder": true
     },
     {
@@ -1197,12 +1203,6 @@
       "modder": true
     },
     {
-      "id": "188047951896117248",
-      "name": "brad 🏒🔥|  (@ZestyCODLeaks)",
-      "username": "brad_.",
-      "modder": true
-    },
-    {
       "id": "473935020898254848",
       "name": "Bradley0104",
       "username": "bradley0104",
@@ -1896,12 +1896,6 @@
       "id": "339519535449112576",
       "name": "Dat boi dank",
       "username": "tfreaper",
-      "modder": true
-    },
-    {
-      "id": "1309108711620350013",
-      "name": "david",
-      "username": "david123_levi_37900",
       "modder": true
     },
     {
