@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T05:38:48.215Z",
+  "generated": "2026-12-14T08:38:48.523Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -3018,12 +3018,6 @@
       "id": "322761185826963456",
       "name": "Gjust24",
       "username": "gjust246404",
-      "modder": true
-    },
-    {
-      "id": "752277294109950062",
-      "name": "glare <>",
-      "username": "flaqco",
       "modder": true
     },
     {
@@ -7590,6 +7584,12 @@
       "id": "1218135842057621514",
       "name": "uzrr_.j",
       "username": "j4yden_67",
+      "modder": true
+    },
+    {
+      "id": "752277294109950062",
+      "name": "v.",
+      "username": "flaqco",
       "modder": true
     },
     {
