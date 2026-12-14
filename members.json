@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T09:38:48.258Z",
+  "generated": "2026-12-14T14:38:48.226Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1740,12 +1740,6 @@
       "id": "346199888838524928",
       "name": "CrimulationHD",
       "username": "crimulationhd",
-      "modder": true
-    },
-    {
-      "id": "579766029396475924",
-      "name": "cris_eduard",
-      "username": "cr15t14n_3du4rd",
       "modder": true
     },
     {
