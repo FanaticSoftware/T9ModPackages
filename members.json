@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T14:38:48.226Z",
+  "generated": "2026-12-14T16:38:48.523Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -114,6 +114,12 @@
       "id": "305551634639880194",
       "name": "[vw] ashyn",
       "username": "vwcy",
+      "modder": true
+    },
+    {
+      "id": "1082740298305773679",
+      "name": "[無我]",
+      "username": "zombiefyd.",
       "modder": true
     },
     {
@@ -3990,12 +3996,6 @@
       "id": "294937815412637697",
       "name": "k7Ysh5A_4.1.",
       "username": "k7ysh5a_4.1.",
-      "modder": true
-    },
-    {
-      "id": "1082740298305773679",
-      "name": "kai",
-      "username": "zombiefyd.",
       "modder": true
     },
     {
