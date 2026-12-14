@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T09:08:53.334Z",
+  "generated": "2026-12-14T14:38:53.337Z",
   "mods": {
     "directors_cut": {
       "favorites": 273,
@@ -138,7 +138,7 @@
     "4_player_onslaught_test_1048f4": {
       "favorites": 26,
       "rating": {
-        "count": 4,
+        "count": 5,
         "average": 4
       }
     },
