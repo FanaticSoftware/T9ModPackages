@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T05:38:48.710Z",
+  "generated": "2026-12-15T06:38:48.600Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -1889,7 +1889,7 @@
     {
       "id": "1321186464507363348",
       "name": "DarkNode",
-      "username": "dark_finalization",
+      "username": "dark_nord1",
       "modder": true
     },
     {
@@ -4008,6 +4008,12 @@
       "id": "1132315787567300648",
       "name": "kallum12345",
       "username": "kallum12345",
+      "modder": true
+    },
+    {
+      "id": "946835345759141899",
+      "name": "kaneki",
+      "username": "rkerjin",
       "modder": true
     },
     {
@@ -7420,7 +7426,7 @@
     },
     {
       "id": "627310420478132225",
-      "name": "ttv/NikoStreamsVT",
+      "name": "ttv/NikoStreamsVT (streaming)",
       "username": "nikostreamsvt",
       "modder": true
     },
