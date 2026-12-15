@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T13:38:48.614Z",
+  "generated": "2026-12-15T15:38:48.878Z",
   "members": [
     {
       "id": "351731884281167873",
@@ -4731,6 +4731,12 @@
       "modder": true
     },
     {
+      "id": "1150221278444269588",
+      "name": "Márkous Kléi Tzéntri",
+      "username": "simbaelite91",
+      "modder": true
+    },
+    {
       "id": "1294884964978135042",
       "name": "Markus Thompson",
       "username": "omiscientstyx",
@@ -7426,7 +7432,7 @@
     },
     {
       "id": "627310420478132225",
-      "name": "ttv/NikoStreamsVT (streaming)",
+      "name": "ttv/NikoStreamsVT",
       "username": "nikostreamsvt",
       "modder": true
     },
