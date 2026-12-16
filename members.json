@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T00:38:48.710Z",
+  "generated": "2026-12-16T05:38:48.619Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -5454,6 +5454,12 @@
       "id": "832322317144162306",
       "name": "NotWhiteVoid",
       "username": "zentrofps",
+      "modder": true
+    },
+    {
+      "id": "1413610985511719085",
+      "name": "notxciiz",
+      "username": "notxciiz_76348",
       "modder": true
     },
     {
