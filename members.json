@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T22:38:48.617Z",
+  "generated": "2026-12-16T23:38:48.687Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1491,12 +1491,6 @@
       "modder": true
     },
     {
-      "id": "664551968143835140",
-      "name": "Charlie charplin",
-      "username": "eogustacaraio",
-      "modder": true
-    },
-    {
       "id": "221828543795953666",
       "name": "Chase",
       "username": "chase445",
@@ -2838,6 +2832,12 @@
       "id": "1420899241613590690",
       "name": "Gaberiel",
       "username": "gaberiel0912",
+      "modder": true
+    },
+    {
+      "id": "664551968143835140",
+      "name": "Galinha assediadora",
+      "username": "eogustacaraio",
       "modder": true
     },
     {
