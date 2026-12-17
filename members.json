@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T17:38:49.333Z",
+  "generated": "2026-12-17T21:38:49.072Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1398,12 +1398,6 @@
       "id": "414662832165093385",
       "name": "Cardiplier",
       "username": "cardlek",
-      "modder": true
-    },
-    {
-      "id": "195686950252969984",
-      "name": "Carl - Manager",
-      "username": "_genpatton",
       "modder": true
     },
     {
