@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T09:28:56.214Z",
+  "generated": "2026-12-17T10:08:56.236Z",
   "mods": {
     "directors_cut": {
       "favorites": 275,
@@ -59,7 +59,7 @@
       }
     },
     "replace_zombies_early_wip": {
-      "favorites": 52,
+      "favorites": 53,
       "rating": {
         "count": 8,
         "average": 5
@@ -227,7 +227,7 @@
       }
     },
     "custom_insertion_317c70": {
-      "favorites": 46,
+      "favorites": 47,
       "rating": {
         "count": 2,
         "average": 4.8
@@ -451,7 +451,7 @@
       }
     },
     "pre_patch_weapons_6e4cf2": {
-      "favorites": 11,
+      "favorites": 12,
       "rating": {
         "count": 0,
         "average": 0
