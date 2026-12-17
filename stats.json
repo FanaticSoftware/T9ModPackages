@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T23:48:55.877Z",
+  "generated": "2026-12-17T00:38:55.794Z",
   "mods": {
     "directors_cut": {
-      "favorites": 274,
+      "favorites": 275,
       "rating": {
         "count": 22,
         "average": 5
@@ -73,7 +73,7 @@
       }
     },
     "day_night": {
-      "favorites": 107,
+      "favorites": 108,
       "rating": {
         "count": 10,
         "average": 4.9
@@ -115,7 +115,7 @@
       }
     },
     "start_with_chrysal_456002": {
-      "favorites": 123,
+      "favorites": 124,
       "rating": {
         "count": 13,
         "average": 5
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 76,
+      "favorites": 77,
       "rating": {
         "count": 4,
         "average": 4.9
