@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T20:38:56.672Z",
+  "generated": "2026-12-17T22:48:56.914Z",
   "mods": {
     "directors_cut": {
       "favorites": 275,
@@ -334,7 +334,7 @@
     "missing_onslaught_maps_f8798d": {
       "favorites": 39,
       "rating": {
-        "count": 1,
+        "count": 2,
         "average": 5
       }
     },
