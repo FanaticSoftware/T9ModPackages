@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T14:58:56.537Z",
+  "generated": "2026-12-17T15:48:56.548Z",
   "mods": {
     "directors_cut": {
       "favorites": 275,
@@ -38,7 +38,7 @@
       }
     },
     "zm_classic": {
-      "favorites": 595,
+      "favorites": 596,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -304,7 +304,7 @@
       }
     },
     "mod_menu_c75d87": {
-      "favorites": 33,
+      "favorites": 34,
       "rating": {
         "count": 5,
         "average": 2.4
@@ -353,7 +353,7 @@
       }
     },
     "camo_changer_f68027": {
-      "favorites": 50,
+      "favorites": 51,
       "rating": {
         "count": 2,
         "average": 5
