@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T22:48:56.914Z",
+  "generated": "2026-12-17T22:58:56.963Z",
   "mods": {
     "directors_cut": {
-      "favorites": 275,
+      "favorites": 276,
       "rating": {
         "count": 22,
         "average": 5
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 188,
+      "favorites": 189,
       "rating": {
         "count": 22,
         "average": 4.9
@@ -38,7 +38,7 @@
       }
     },
     "zm_classic": {
-      "favorites": 596,
+      "favorites": 597,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 108,
+      "favorites": 109,
       "rating": {
         "count": 6,
         "average": 4.5
@@ -150,7 +150,7 @@
       }
     },
     "chaos_478629": {
-      "favorites": 50,
+      "favorites": 51,
       "rating": {
         "count": 6,
         "average": 4.3
@@ -227,7 +227,7 @@
       }
     },
     "custom_insertion_317c70": {
-      "favorites": 48,
+      "favorites": 49,
       "rating": {
         "count": 2,
         "average": 4.8
@@ -262,7 +262,7 @@
       }
     },
     "point_per_bullit_8a7781": {
-      "favorites": 5,
+      "favorites": 6,
       "rating": {
         "count": 0,
         "average": 0
@@ -381,7 +381,7 @@
       }
     },
     "xevs_wheel_of_doom_020817": {
-      "favorites": 6,
+      "favorites": 7,
       "rating": {
         "count": 0,
         "average": 0
@@ -423,7 +423,7 @@
       }
     },
     "tier_v_perks_field_upgrades": {
-      "favorites": 20,
+      "favorites": 21,
       "rating": {
         "count": 1,
         "average": 5
