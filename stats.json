@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T10:38:56.123Z",
+  "generated": "2026-12-17T10:48:56.240Z",
   "mods": {
     "directors_cut": {
       "favorites": 275,
@@ -241,7 +241,7 @@
       }
     },
     "infinite_ammo_e8e45c": {
-      "favorites": 44,
+      "favorites": 43,
       "rating": {
         "count": 4,
         "average": 5
