@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T02:38:49.316Z",
+  "generated": "2026-12-17T03:38:49.008Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -6072,6 +6072,12 @@
       "id": "552062519171350550",
       "name": "Relaxo",
       "username": ".relaxo.",
+      "modder": true
+    },
+    {
+      "id": "669900440342757407",
+      "name": "rem---777",
+      "username": "rem777_",
       "modder": true
     },
     {
