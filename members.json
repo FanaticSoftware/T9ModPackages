@@ -1,11 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T13:38:49.024Z",
+  "generated": "2026-12-18T15:38:49.103Z",
   "members": [
     {
       "id": "544286066480381953",
       "name": "࣪ ִֶָ☾.݁ᛪ༙ Xyra ࣪ ִֶָ☾.݁ᛪ༙",
       "username": "unchartedsandwich",
+      "modder": true
+    },
+    {
+      "id": "1583489315302932571",
+      "name": "_____ping_____",
+      "username": "_____ping_____",
       "modder": true
     },
     {
@@ -1119,6 +1125,12 @@
       "modder": true
     },
     {
+      "id": "923319205716168734",
+      "name": "BloodSmoke",
+      "username": "dark.giratina",
+      "modder": true
+    },
+    {
       "id": "1032892158853775400",
       "name": "bluerose",
       "username": "bluerose3846",
@@ -1890,12 +1902,6 @@
       "id": "278992390000345088",
       "name": "Dark_Phantom",
       "username": "wiseoldman53721",
-      "modder": true
-    },
-    {
-      "id": "923319205716168734",
-      "name": "DarkGiratina",
-      "username": "dark.giratina",
       "modder": true
     },
     {
