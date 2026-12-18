@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T06:38:49.185Z",
+  "generated": "2026-12-18T07:38:49.013Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1866,6 +1866,12 @@
       "id": "414516967454539796",
       "name": "Dark Aether Ghost (Kenobi)",
       "username": "darkaetherghost",
+      "modder": true
+    },
+    {
+      "id": "278992390000345088",
+      "name": "Dark_Phantom",
+      "username": "wiseoldman53721",
       "modder": true
     },
     {
