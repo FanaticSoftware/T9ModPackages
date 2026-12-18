@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T05:38:49.075Z",
+  "generated": "2026-12-18T06:38:49.185Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -3051,12 +3051,6 @@
       "modder": true
     },
     {
-      "id": "1441617257200353312",
-      "name": "Good Adolf",
-      "username": "67master_84009",
-      "modder": true
-    },
-    {
       "id": "416002022601654283",
       "name": "Goodmorning",
       "username": "goodmorming",
@@ -4770,6 +4764,12 @@
       "id": "1453899549021175989",
       "name": "Mason.mas2",
       "username": "mason.mas2",
+      "modder": true
+    },
+    {
+      "id": "1441617257200353312",
+      "name": "MasterBeater2077",
+      "username": "67master_84009",
       "modder": true
     },
     {
