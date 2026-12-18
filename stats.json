@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T14:38:57.372Z",
+  "generated": "2026-12-18T17:58:57.663Z",
   "mods": {
     "directors_cut": {
       "favorites": 278,
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 189,
+      "favorites": 190,
       "rating": {
         "count": 22,
         "average": 4.9
@@ -150,7 +150,7 @@
       }
     },
     "chaos_478629": {
-      "favorites": 51,
+      "favorites": 52,
       "rating": {
         "count": 6,
         "average": 4.3
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 77,
+      "favorites": 78,
       "rating": {
         "count": 4,
         "average": 4.9
@@ -248,7 +248,7 @@
       }
     },
     "classic_point_system_cc5eb4": {
-      "favorites": 25,
+      "favorites": 26,
       "rating": {
         "count": 2,
         "average": 2.8
@@ -297,7 +297,7 @@
       }
     },
     "prepatch_version_of_deadwire_73748a": {
-      "favorites": 16,
+      "favorites": 17,
       "rating": {
         "count": 0,
         "average": 0
@@ -388,7 +388,7 @@
       }
     },
     "instant_pact_132539": {
-      "favorites": 8,
+      "favorites": 9,
       "rating": {
         "count": 0,
         "average": 0
