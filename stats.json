@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T09:38:58.289Z",
+  "generated": "2026-12-19T16:18:58.561Z",
   "mods": {
     "directors_cut": {
-      "favorites": 279,
+      "favorites": 280,
       "rating": {
         "count": 22,
         "average": 5
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 111,
+      "favorites": 112,
       "rating": {
         "count": 6,
         "average": 4.5
@@ -304,7 +304,7 @@
       }
     },
     "mod_menu_c75d87": {
-      "favorites": 35,
+      "favorites": 36,
       "rating": {
         "count": 5,
         "average": 2.4
