@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T01:25:01.769Z",
+  "generated": "2026-12-19T08:04:24.098Z",
   "drafts": [
     {
       "id": "1_e59066",
@@ -64,6 +64,17 @@
           "441010e0065cda38"
         ]
       }
+    },
+    {
+      "id": "arma_especial",
+      "title": "Arma Especial",
+      "author": {
+        "id": "385184518216089600",
+        "name": "alpha_115"
+      },
+      "collaborators": [],
+      "claimed": "2026-12-19T08:04:24.098Z",
+      "updated": "2026-12-19T08:04:24.098Z"
     },
     {
       "id": "asldjaslkdjasltestbuild",
