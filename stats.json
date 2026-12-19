@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T09:28:58.365Z",
+  "generated": "2026-12-19T09:38:58.289Z",
   "mods": {
     "directors_cut": {
       "favorites": 279,
@@ -332,7 +332,7 @@
       }
     },
     "missing_onslaught_maps_f8798d": {
-      "favorites": 39,
+      "favorites": 40,
       "rating": {
         "count": 2,
         "average": 5
@@ -374,7 +374,7 @@
       }
     },
     "rouge_run_87efcf": {
-      "favorites": 23,
+      "favorites": 24,
       "rating": {
         "count": 3,
         "average": 5
