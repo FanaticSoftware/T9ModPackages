@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T23:38:49.292Z",
+  "generated": "2026-12-19T04:38:49.079Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -3609,6 +3609,12 @@
       "modder": true
     },
     {
+      "id": "1254298153373532181",
+      "name": "iwannadie",
+      "username": "eternallyattachedtohersoul",
+      "modder": true
+    },
+    {
       "id": "662100730047627275",
       "name": "IZON",
       "username": "izondlamb.exe",
@@ -7086,12 +7092,6 @@
       "id": "1075875492516864000",
       "name": "swng.by.xim",
       "username": "imdatnga",
-      "modder": true
-    },
-    {
-      "id": "1254298153373532181",
-      "name": "syko",
-      "username": "eternallyattachedtohersoul",
       "modder": true
     },
     {
