@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T22:38:57.634Z",
+  "generated": "2026-12-19T09:28:58.365Z",
   "mods": {
     "directors_cut": {
-      "favorites": 278,
+      "favorites": 279,
       "rating": {
         "count": 22,
         "average": 5
@@ -17,14 +17,14 @@
       }
     },
     "onslaught_survival": {
-      "favorites": 166,
+      "favorites": 167,
       "rating": {
         "count": 13,
         "average": 4.8
       }
     },
     "holiday_events": {
-      "favorites": 190,
+      "favorites": 191,
       "rating": {
         "count": 22,
         "average": 4.9
@@ -52,14 +52,14 @@
       }
     },
     "t9_bots": {
-      "favorites": 110,
+      "favorites": 111,
       "rating": {
         "count": 6,
         "average": 4.5
       }
     },
     "replace_zombies_early_wip": {
-      "favorites": 53,
+      "favorites": 54,
       "rating": {
         "count": 8,
         "average": 5
