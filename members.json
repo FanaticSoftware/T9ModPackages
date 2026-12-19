@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T20:38:49.132Z",
+  "generated": "2026-12-19T22:38:49.236Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1386,6 +1386,12 @@
       "id": "716098453226258486",
       "name": "C O O P",
       "username": "coopswrld",
+      "modder": true
+    },
+    {
+      "id": "705922470795804741",
+      "name": "C₂₂H₂₈N₂O",
+      "username": "universalfentdealer",
       "modder": true
     },
     {
@@ -4413,12 +4419,6 @@
       "modder": true
     },
     {
-      "id": "1064393361185853582",
-      "name": "lecouch",
-      "username": "cjn67",
-      "modder": true
-    },
-    {
       "id": "421130804438106123",
       "name": "Lee2124",
       "username": "lee2124",
@@ -7008,6 +7008,12 @@
       "id": "207342532982472717",
       "name": "stewie",
       "username": "wackstewie",
+      "modder": true
+    },
+    {
+      "id": "1064393361185853582",
+      "name": "stg",
+      "username": "cjn67",
       "modder": true
     },
     {
