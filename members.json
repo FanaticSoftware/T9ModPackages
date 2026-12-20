@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T19:38:49.364Z",
+  "generated": "2026-12-20T23:38:49.357Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -6906,6 +6906,12 @@
       "id": "797958857778528256",
       "name": "Sorynx",
       "username": "sorynx",
+      "modder": true
+    },
+    {
+      "id": "1006839849896128512",
+      "name": "SpaceCowBoy3489",
+      "username": "alucard3489.",
       "modder": true
     },
     {
