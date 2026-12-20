@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T19:18:59.804Z",
+  "generated": "2026-12-20T23:18:59.924Z",
   "mods": {
     "directors_cut": {
       "favorites": 281,
@@ -45,7 +45,7 @@
       }
     },
     "aetheria": {
-      "favorites": 104,
+      "favorites": 105,
       "rating": {
         "count": 12,
         "average": 4.7
