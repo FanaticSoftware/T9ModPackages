@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T13:38:49.275Z",
+  "generated": "2026-12-20T17:38:49.478Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -402,6 +402,12 @@
       "id": "715188277153497112",
       "name": "๕ฮیэห",
       "username": "casen.nobody",
+      "modder": true
+    },
+    {
+      "id": "252354101386412034",
+      "name": "778",
+      "username": "elster_lstr",
       "modder": true
     },
     {
