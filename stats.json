@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T00:48:59.838Z",
+  "generated": "2026-12-21T03:28:59.991Z",
   "mods": {
     "directors_cut": {
       "favorites": 281,
@@ -171,7 +171,7 @@
       }
     },
     "test_lot_of_health_eb14c2": {
-      "favorites": 65,
+      "favorites": 66,
       "rating": {
         "count": 7,
         "average": 4.4
@@ -227,7 +227,7 @@
       }
     },
     "custom_insertion_317c70": {
-      "favorites": 51,
+      "favorites": 52,
       "rating": {
         "count": 2,
         "average": 4.8
@@ -276,7 +276,7 @@
       }
     },
     "weapon_mod_51daaf": {
-      "favorites": 31,
+      "favorites": 32,
       "rating": {
         "count": 8,
         "average": 4.6
@@ -304,7 +304,7 @@
       }
     },
     "mod_menu_c75d87": {
-      "favorites": 36,
+      "favorites": 37,
       "rating": {
         "count": 5,
         "average": 2.4
@@ -353,7 +353,7 @@
       }
     },
     "camo_changer_f68027": {
-      "favorites": 51,
+      "favorites": 52,
       "rating": {
         "count": 2,
         "average": 5
