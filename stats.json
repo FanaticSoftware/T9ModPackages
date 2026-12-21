@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T19:29:00.594Z",
+  "generated": "2026-12-21T20:29:00.809Z",
   "mods": {
     "directors_cut": {
       "favorites": 282,
@@ -306,8 +306,8 @@
     "mod_menu_c75d87": {
       "favorites": 37,
       "rating": {
-        "count": 5,
-        "average": 2.4
+        "count": 6,
+        "average": 2.5
       }
     },
     "make_ww_great_again_e0869b": {
@@ -327,7 +327,7 @@
     "firebase_z_mimic_step_skip_fd4bc0": {
       "favorites": 15,
       "rating": {
-        "count": 1,
+        "count": 2,
         "average": 5
       }
     },
