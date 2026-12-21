@@ -358,7 +358,17 @@
       "files": 2,
       "by": "553670083474620417",
       "updated": "2026-11-07T18:03:11.495Z"
+    },
+    "arme_miracle_au_spawn_74a0ab": {
+      "file": "shared_projects/arme_miracle_au_spawn_74a0ab/60511724b4a393e3.cwm",
+      "size": 863957,
+      "sha256": "60511724b4a393e3f910b3db04a86d4bfbdda604fcbb08840f55f2e4b0cd22db",
+      "basedOn": "",
+      "version": "20261221-151210",
+      "files": 1,
+      "by": "1342158519360557127",
+      "updated": "2026-12-21T15:17:19.761Z"
     }
   },
-  "generated": "2026-11-07T18:03:11.495Z"
+  "generated": "2026-12-21T15:17:19.761Z"
 }
