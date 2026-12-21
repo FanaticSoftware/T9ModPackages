@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T13:39:00.451Z",
+  "generated": "2026-12-21T15:19:00.509Z",
   "mods": {
     "directors_cut": {
       "favorites": 282,
@@ -465,7 +465,7 @@
       }
     },
     "all_skills_tier_v_aab5e6": {
-      "favorites": 0,
+      "favorites": 1,
       "rating": {
         "count": 1,
         "average": 5
