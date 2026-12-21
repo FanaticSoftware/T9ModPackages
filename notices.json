@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T08:41:04.773Z",
+  "generated": "2026-12-21T18:32:00.539Z",
   "notices": [
+    {
+      "key": "95e13f4d8bf8d46922eec3de143c66c3bed3bd8bafb788ebab75b7073c2a67b5",
+      "status": "approved",
+      "mod": "P.R.O.G.+ [BETA]",
+      "id": "p_r_o_g_a8cb57",
+      "version": "20261221-182003",
+      "progression": "allowed",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-21T18:32:00.332Z"
+    },
     {
       "key": "711b4aff809fc31f3cbe8cb9e033bbd36dcb0865fefbcd2a496a5456a5712524",
       "status": "approved",
@@ -2101,16 +2112,6 @@
       "reason": "**drain** (@drainbb) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T06:40:18.779Z"
-    },
-    {
-      "key": "8eec44f86fd4241236086fdde5b89a59b45944b215c503364b52075babc74566",
-      "status": "collab",
-      "mod": "4 Player Onslaught",
-      "id": "4_player_onslaught_test_1048f4",
-      "version": null,
-      "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
-      "by": "",
-      "at": "2026-09-27T05:04:01.588Z"
     }
   ]
 }
