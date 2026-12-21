@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T17:01:47.757Z",
+  "generated": "2026-12-21T08:41:04.773Z",
   "notices": [
+    {
+      "key": "711b4aff809fc31f3cbe8cb9e033bbd36dcb0865fefbcd2a496a5456a5712524",
+      "status": "approved",
+      "mod": "Boss Rush fixed",
+      "id": "boss_rush_fixed",
+      "version": "20261221-015114",
+      "progression": "allowed",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-21T08:41:04.513Z"
+    },
     {
       "key": "678cf1cbec3db491509060038facfb54b54d1cb0440ed92e9eb459b5139809ce",
       "status": "approved",
@@ -2100,16 +2111,6 @@
       "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
       "by": "",
       "at": "2026-09-27T05:04:01.588Z"
-    },
-    {
-      "key": "640385b82f3367c841dc3d10c1cf94156a8b40b8e544e06d3ac04bbb4c702f65",
-      "status": "collab",
-      "mod": "4 Player Onslaught",
-      "id": "4_player_onslaught_test_1048f4",
-      "version": null,
-      "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
-      "by": "",
-      "at": "2026-09-27T05:03:57.038Z"
     }
   ]
 }
