@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T17:01:43.053Z",
+  "generated": "2026-12-21T08:40:59.949Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -326,6 +326,60 @@
         "244657466783170560": "Figglebottom"
       },
       "collaboratorsCanSubmit": true
+    },
+    {
+      "title": "Boss Rush fixed",
+      "description": "Official Boss Rush setup, with Outbreak left on. Legion skips the silo steps and goes straight to the fight.",
+      "author": {
+        "discordName": "valentinelaserbeam",
+        "id": "790606165770895381",
+        "name": "valentinelaserbeam"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "d948ff80b0794b0a350838dad745d63da30974136cb5c055b9d1243ba56e28cf",
+      "scan": {
+        "critical": 0,
+        "high": 14,
+        "low": 1,
+        "medium": 50,
+        "rules": "2026.09.26",
+        "summary": "14 high, 50 medium, 1 low"
+      },
+      "settings": 1,
+      "tags": [
+        "Bosses / Specials",
+        "Easter Egg / Quest",
+        "Round-Based Maps",
+        "Die Maschine",
+        "Firebase Z",
+        "Mauer der Toten",
+        "Forsaken",
+        "Outbreak"
+      ],
+      "changelog": "",
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-21T08:40:59.660Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1584387767545241775"
+      },
+      "id": "boss_rush_fixed",
+      "version": "20261221-015114",
+      "file": "mod_packages/boss_rush_fixed/boss_rush_fixed-20261221-015114.cwm",
+      "size": 526613,
+      "sha256": "0ab0d700fd333c13a51c2b328678a59390ec0aff2e1da71330ff3e220b44bda2",
+      "history": [
+        {
+          "version": "20261221-015114",
+          "changelog": "",
+          "published": "2026-12-21T08:40:59.660Z"
+        }
+      ],
+      "thumbnail": "mod_packages/boss_rush_fixed/thumbnail.png",
+      "thumbnailSha256": "746ba07079d0b46c69f87963bfed6d09d06ced46b6e03c27f9adfa5b851fbe7b",
+      "collaborators": []
     },
     {
       "title": "all camos changer",
