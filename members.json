@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T04:38:50.771Z",
+  "generated": "2026-12-21T06:38:49.668Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -4296,6 +4296,12 @@
       "id": "658115556167385114",
       "name": "knightblade03x",
       "username": "knightblade03x",
+      "modder": true
+    },
+    {
+      "id": "794384098704883712",
+      "name": "kode",
+      "username": "7yearz7tearz7diez",
       "modder": true
     },
     {
