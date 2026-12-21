@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T08:40:59.949Z",
+  "generated": "2026-12-21T18:31:55.078Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -2543,6 +2543,64 @@
         ]
       },
       "collaboratorsCanSubmit": true
+    },
+    {
+      "title": "P.R.O.G.+ [BETA]",
+      "description": "Adds a 115-level military progression system with custom ranks, rewards, harder zombie damage, and mini-bosses every 5 levels.\n\nFeatures:\n- 115 Levels & Military Ranks: Earn XP through kills with scaling requirements up to level 115, granting Essence or Salvage rewards on each level-up.\n- Mini-Boss Encounters: Every 5 levels, a giant burning boss spawns with scaled health, wipes remaining regular zombies, displays a live HP bar on hit, and drops random rewards (Scorestreaks, Essence, Salvage, or Speed Boost).\n- Increased Danger: Regular zombies deal 2x damage, while bosses deal 4x damage.\n- Atmospheric Quotes: Displays war quotes at the start of a match and rank status updates each round.\n\n---\n\nДобавляет систему военной прогрессии из 115 уровней с воинскими званиями, наградами, повышенным уроном зомби и мини-боссами каждые 5 уровней.\n\nОсобенности:\n- 115 уровней и воинские звания: получайте опыт за убийства с растущими требованиями вплоть до 115-го уровня, зарабатывая эссенцию или ресурсы при каждом повышении.\n- Битвы с мини-боссами: каждые 5 уровней появляется огромный горящий босс с увеличенным запасом здоровья, уничтожает всех остальных обычных зомби на карте, показывает шкалу HP при попадании и даёт случайную награду за победу (скорстрик, эссенцию, ресурсы или ускорение бега).\n- Повышенная сложность: обычные зомби наносят в 2 раза больше урона, а боссы — в 4 раза больше.\n- Атмосферные цитаты: в начале матча выводятся цитаты о войне, а в начале каждого раунда обновляется статус текущего ранга.",
+      "author": {
+        "discordName": "lertysujsjs_11398",
+        "id": "1564008046500384889",
+        "name": "P.O.Lertys"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "6b96b8566711d64a5fb3ec297ffc405dbe116f2ec0d3f83569f5462bdf387550",
+      "scan": {
+        "critical": 0,
+        "high": 3,
+        "low": 0,
+        "medium": 0,
+        "rules": "2026.09.26",
+        "summary": "3 high"
+      },
+      "settings": 0,
+      "tags": [
+        "Gameplay Overhaul",
+        "Difficulty",
+        "Challenge / Custom Rules",
+        "Points / Economy",
+        "Zombies / AI",
+        "Bosses / Specials",
+        "Scorestreaks",
+        "Player Health / Downs",
+        "All Maps",
+        "Hard",
+        "Solo",
+        "Co-op"
+      ],
+      "changelog": "",
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-21T18:31:54.759Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1584561828703371408"
+      },
+      "id": "p_r_o_g_a8cb57",
+      "version": "20261221-182003",
+      "file": "mod_packages/p_r_o_g_a8cb57/p_r_o_g_a8cb57-20261221-182003.cwm",
+      "size": 1474665,
+      "sha256": "8cb1c81ebd5289599cdd363310bf5eb5e748d306628fee96da145d1ceef73173",
+      "history": [
+        {
+          "version": "20261221-182003",
+          "changelog": "",
+          "published": "2026-12-21T18:31:54.759Z"
+        }
+      ],
+      "thumbnail": "mod_packages/p_r_o_g_a8cb57/thumbnail.png",
+      "thumbnailSha256": "0c4ae92c8052795321e39094b26cc7cef1dd34a64605a209b3820cf90716dccb",
+      "collaborators": []
     },
     {
       "title": "point per bullit",
