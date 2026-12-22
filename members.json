@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T17:38:49.850Z",
+  "generated": "2026-12-22T18:38:49.727Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1365,12 +1365,6 @@
       "modder": true
     },
     {
-      "id": "414662832165093385",
-      "name": "Bunny enough",
-      "username": "cardlek",
-      "modder": true
-    },
-    {
       "id": "1347333735972077599",
       "name": "bunnyboy",
       "username": "bunnyangel0927",
@@ -1470,6 +1464,12 @@
       "id": "279815318434480139",
       "name": "Card Division",
       "username": "carddivision",
+      "modder": true
+    },
+    {
+      "id": "414662832165093385",
+      "name": "Cardlek",
+      "username": "cardlek",
       "modder": true
     },
     {
