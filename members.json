@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T01:38:50.301Z",
+  "generated": "2026-12-23T02:38:49.839Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -5058,12 +5058,6 @@
       "id": "431588277787688960",
       "name": "mo",
       "username": "mo.xx",
-      "modder": true
-    },
-    {
-      "id": "984222345201848430",
-      "name": "ModzIsMyWeed",
-      "username": "modzismyweed",
       "modder": true
     },
     {
