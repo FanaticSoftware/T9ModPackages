@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T12:59:02.748Z",
+  "generated": "2026-12-23T14:59:02.597Z",
   "mods": {
     "directors_cut": {
       "favorites": 283,
@@ -17,7 +17,7 @@
       }
     },
     "onslaught_survival": {
-      "favorites": 167,
+      "favorites": 168,
       "rating": {
         "count": 13,
         "average": 4.8
@@ -59,7 +59,7 @@
       }
     },
     "replace_zombies_early_wip": {
-      "favorites": 54,
+      "favorites": 55,
       "rating": {
         "count": 8,
         "average": 5
@@ -332,7 +332,7 @@
       }
     },
     "missing_onslaught_maps_f8798d": {
-      "favorites": 40,
+      "favorites": 41,
       "rating": {
         "count": 2,
         "average": 5
