@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T12:38:49.825Z",
+  "generated": "2026-12-23T13:38:49.958Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -2181,6 +2181,12 @@
       "modder": true
     },
     {
+      "id": "1081885709754957905",
+      "name": "Domes",
+      "username": "wildwest_33360",
+      "modder": true
+    },
+    {
       "id": "1114728723254628432",
       "name": "DON SHABOINGBOING",
       "username": "vaultboy262",
@@ -2214,12 +2220,6 @@
       "id": "333483060236648450",
       "name": "doof",
       "username": "__doof",
-      "modder": true
-    },
-    {
-      "id": "1081885709754957905",
-      "name": "Doom",
-      "username": "wildwest_33360",
       "modder": true
     },
     {
