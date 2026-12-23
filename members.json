@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T22:38:49.838Z",
+  "generated": "2026-12-23T23:38:49.899Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -426,6 +426,12 @@
       "id": "1118444043995729950",
       "name": "8bit",
       "username": "b.y.t.e",
+      "modder": true
+    },
+    {
+      "id": "991356144813604875",
+      "name": "8th deadly sin",
+      "username": ".junketsu.",
       "modder": true
     },
     {
@@ -7134,12 +7140,6 @@
       "id": "431523669089452052",
       "name": "Superfudge247",
       "username": "superfudge247",
-      "modder": true
-    },
-    {
-      "id": "991356144813604875",
-      "name": "Surge",
-      "username": ".junketsu.",
       "modder": true
     },
     {
