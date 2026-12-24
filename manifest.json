@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T09:25:59.265Z",
+  "generated": "2026-12-24T09:26:25.787Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1973,6 +1973,66 @@
       "thumbnail": "mod_packages/make_ww_great_again_e0869b/thumbnail.png",
       "thumbnailSha256": "7d9539ae39d8f8418ab5c0b78cbeaa8382ffaf5923d45b97c81d10b88161fe0b",
       "collaborators": []
+    },
+    {
+      "title": "Menu Easy To Use (UPDATED) CWZ",
+      "description": "This menu allows you to play zombies with a fun easy experience. You can invite a friend into a lobby and both have fun. The menu offers a variety of things to explore so have fun! \n\nKnife + Aim to open menu\n\naim + shoot for up and down\n\nf to select",
+      "author": {
+        "discordName": "chasethebag._.",
+        "id": "980244022360678420",
+        "name": "chasethebag._."
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "4b4b308a626cecca8e563a74898e2019ff5a319a44d24c4ccef8f2fb9c8a0029",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 8,
+        "rules": "2026.09.26",
+        "summary": "8 medium"
+      },
+      "settings": 0,
+      "tags": [
+        "Weapons",
+        "Wonder Weapons",
+        "Perks",
+        "Pack-a-Punch",
+        "Zombies / AI",
+        "Power-ups",
+        "All Maps",
+        "Easy"
+      ],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-24T09:26:25.480Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1585512088581968002"
+      },
+      "id": "menu_xxx_2566d7",
+      "version": "20261224-041903",
+      "file": "mod_packages/menu_xxx_2566d7/menu_xxx_2566d7-20261224-041903.cwm",
+      "size": 219417,
+      "sha256": "c4d17b78d5f61bd166334e7bf743c0e490e775baeb052c0b9c7e7456221fa61b",
+      "history": [
+        {
+          "version": "20261224-041903",
+          "changelog": "",
+          "published": "2026-12-24T09:26:25.480Z"
+        }
+      ],
+      "thumbnail": "mod_packages/menu_xxx_2566d7/thumbnail.png",
+      "thumbnailSha256": "bcaeb71bf0a179c94958078e20cb873172ed7f6bf1a440b6984e4465e2cc4a80",
+      "collaborators": [],
+      "testerAccounts": {
+        "980244022360678420": [
+          "7e5bcd17fe16fa17"
+        ]
+      }
     },
     {
       "title": "Missing Maps Collection",
