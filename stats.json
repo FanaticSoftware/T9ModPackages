@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T10:29:03.318Z",
+  "generated": "2026-12-24T16:49:03.554Z",
   "mods": {
     "directors_cut": {
       "favorites": 284,
@@ -483,6 +483,13 @@
       "rating": {
         "count": 1,
         "average": 5
+      }
+    },
+    "boots_on_the_ground_a8498b": {
+      "favorites": 1,
+      "rating": {
+        "count": 0,
+        "average": 0
       }
     }
   }
