@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T18:32:24.357Z",
+  "generated": "2026-12-24T03:13:09.708Z",
   "notices": [
+    {
+      "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
+      "status": "collab",
+      "mod": "RandomRewards",
+      "id": "randomrewards_010c46",
+      "version": null,
+      "reason": "**Gattara** (@gattara_32889) accepted your invitation and is now a co-author.",
+      "by": "",
+      "at": "2026-12-24T03:13:09.536Z"
+    },
     {
       "key": "eb23b99d3d6a6ebbe09f92a8143255260009ff247b98f4855e8aeb251fb33596",
       "status": "rejected",
@@ -2102,16 +2112,6 @@
       "reason": "**Bradley0104** (@bradley0104) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T14:46:55.932Z"
-    },
-    {
-      "key": "9be12ea475b98008655993b9ec88410c5079dd3e4b6b6f91c15d84746bd24661",
-      "status": "collab",
-      "mod": "DM Nacht",
-      "id": "dm_nacht_74d31a",
-      "version": null,
-      "reason": "**Bradley0104** (@bradley0104) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T14:03:20.425Z"
     }
   ]
 }
