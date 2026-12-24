@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated": "2026-11-07T14:30:45.505Z",
+  "generated": "2026-12-24T03:11:42.581Z",
   "invites": [
+    {
+      "key": "267433207fd4c2e56ec06929538ad11ca81cddcf8aeb4a640b3db6950b2039ed",
+      "mod": "randomrewards_010c46",
+      "title": "RandomRewards",
+      "ownerId": "562320216676106251",
+      "ownerName": "kevingy",
+      "at": "2026-12-24T03:11:42.581Z",
+      "askedAs": "e6043f0bb686d806cfed26ef49784ac69fdacef1331c6d2710fed920006a5dab"
+    },
     {
       "key": "6f063786e1c1c52af2826b0d53377123cb398a4793f8ebf722b3b591ddb77533",
       "mod": "mod_menu_796e25",
