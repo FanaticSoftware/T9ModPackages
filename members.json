@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T17:38:49.967Z",
+  "generated": "2026-12-24T18:38:50.023Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -3213,6 +3213,12 @@
       "modder": true
     },
     {
+      "id": "1504233639326519366",
+      "name": "Grongo",
+      "username": "grongomung360",
+      "modder": true
+    },
+    {
       "id": "1285686525555642371",
       "name": "Grünertampon",
       "username": "zstazatata",
@@ -3624,6 +3630,12 @@
       "id": "929557107357933569",
       "name": "Itachi Uchiha",
       "username": "kermitvr01",
+      "modder": true
+    },
+    {
+      "id": "437678683088617492",
+      "name": "ItachiROG",
+      "username": "itachirog",
       "modder": true
     },
     {
@@ -7606,7 +7618,7 @@
     },
     {
       "id": "627310420478132225",
-      "name": "ttv/NikoStreamsVT (streaming)",
+      "name": "ttv/NikoStreamsVT",
       "username": "nikostreamsvt",
       "modder": true
     },
