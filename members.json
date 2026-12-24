@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T06:38:49.921Z",
+  "generated": "2026-12-24T07:38:50.297Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -6906,6 +6906,12 @@
       "id": "425430500774117386",
       "name": "son-konan",
       "username": "son_konan",
+      "modder": true
+    },
+    {
+      "id": "1366686850848133161",
+      "name": "Son3ForYou",
+      "username": "_son3for4ik",
       "modder": true
     },
     {
