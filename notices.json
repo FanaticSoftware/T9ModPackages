@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T09:26:30.413Z",
+  "generated": "2026-12-24T09:27:00.474Z",
   "notices": [
+    {
+      "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
+      "status": "rejected",
+      "mod": "Random Rewards",
+      "id": "randomrewards_010c46",
+      "version": "20261224-055633",
+      "reason": "Change the thumbnail, we don't want AI thumbnails",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-24T09:27:00.225Z"
+    },
     {
       "key": "d813230cb8778a2e1d222e0c205bdbdcc4e26eb2d76746e57837e6dbda4e4078",
       "status": "approved",
@@ -2104,16 +2114,6 @@
       "reason": "**Stevi** (@thatguystevie) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T17:36:19.399Z"
-    },
-    {
-      "key": "8eec44f86fd4241236086fdde5b89a59b45944b215c503364b52075babc74566",
-      "status": "approved",
-      "mod": "Dead Light Green Light",
-      "id": "deadlight_greenlight_fc56b7",
-      "version": "20260927-033745",
-      "reason": "",
-      "by": "illuminatidonut",
-      "at": "2026-09-27T15:45:49.444Z"
     }
   ]
 }
