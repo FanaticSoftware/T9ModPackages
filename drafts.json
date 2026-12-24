@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T04:40:46.363Z",
+  "generated": "2026-12-24T04:51:17.332Z",
   "drafts": [
     {
       "id": "1_e59066",
@@ -310,7 +310,12 @@
       },
       "collaborators": [],
       "claimed": "2026-12-24T04:39:54.320Z",
-      "updated": "2026-12-24T04:40:46.363Z"
+      "updated": "2026-12-24T04:40:46.363Z",
+      "testerAccounts": {
+        "980244022360678420": [
+          "7e5bcd17fe16fa17"
+        ]
+      }
     },
     {
       "id": "outbreak_survival_87a89c",
