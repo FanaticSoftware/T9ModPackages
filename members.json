@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T19:38:50.088Z",
+  "generated": "2026-12-24T21:38:49.958Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -5274,6 +5274,12 @@
       "id": "1048966573160927303",
       "name": "MysticMoth",
       "username": "may_god_forgive_us",
+      "modder": true
+    },
+    {
+      "id": "723132929412300900",
+      "name": "nafaysarim69",
+      "username": "nafaysarim698266",
       "modder": true
     },
     {
