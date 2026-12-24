@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T03:13:06.769Z",
+  "generated": "2026-12-24T03:16:10.166Z",
   "drafts": [
     {
       "id": "1_e59066",
@@ -357,6 +357,12 @@
       "collaboratorsCanSubmit": true,
       "collaboratorNames": {
         "1517688249525604375": "Gattara"
+      },
+      "testerAccounts": {
+        "562320216676106251": [
+          "19110f90d575dbeb",
+          "19c00703a7cd17e1"
+        ]
       }
     },
     {
