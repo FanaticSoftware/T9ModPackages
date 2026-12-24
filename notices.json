@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T03:13:09.708Z",
+  "generated": "2026-12-24T09:26:04.514Z",
   "notices": [
+    {
+      "key": "95e13f4d8bf8d46922eec3de143c66c3bed3bd8bafb788ebab75b7073c2a67b5",
+      "status": "approved",
+      "mod": "P.R.O.G.+ [BETA]",
+      "id": "p_r_o_g_a8cb57",
+      "version": "20261223-012033",
+      "progression": "allowed",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-24T09:26:04.350Z"
+    },
     {
       "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
       "status": "collab",
@@ -2102,16 +2113,6 @@
       "reason": "**Bradley0104** (@bradley0104) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T14:47:06.488Z"
-    },
-    {
-      "key": "9be12ea475b98008655993b9ec88410c5079dd3e4b6b6f91c15d84746bd24661",
-      "status": "collab",
-      "mod": "Asldjaslkdjasltestbuild",
-      "id": "asldjaslkdjasltestbuild",
-      "version": null,
-      "reason": "**Bradley0104** (@bradley0104) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T14:46:55.932Z"
     }
   ]
 }
