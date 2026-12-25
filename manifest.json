@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T09:26:25.787Z",
+  "generated": "2026-12-25T22:06:24.088Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -2888,6 +2888,77 @@
           "6e205dec500fa973"
         ]
       }
+    },
+    {
+      "title": "Random Rewards",
+      "description": "I created RandomRewards to make Zombies camo grinding more enjoyable. I really like the Holiday Mod, but the pumpkin heads can make certain weapon challenges more difficult, especially with sniper rifles and melee weapons.\n\nRandomRewards provides similar benefits while maintaining the traditional Zombies experience. Armor upgrades, armor refills, Pack-a-Punch upgrades, ammo refills, and Insta-Kill power-ups are randomly awarded as you play and eliminate zombies.\n\nThe mod is designed for both solo and private co-op matches, with balanced rewards that help players progress through the rounds without taking away the fun of the game.",
+      "author": {
+        "discordName": "kevingy",
+        "id": "562320216676106251",
+        "name": "kevingy"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "9023e043f4cb479719813e03baaa9be79ce6fc8d48e1bf20ef7d1f5cd64f496f",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 8,
+        "rules": "2026.09.26",
+        "summary": "8 medium"
+      },
+      "settings": 0,
+      "tags": [
+        "Difficulty",
+        "Quality of Life",
+        "Weapons",
+        "Pack-a-Punch",
+        "Armor / Rarity",
+        "Round-Based Maps",
+        "Easy",
+        "Solo",
+        "Co-op"
+      ],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "saintvertigo",
+        "byId": "684408486456852481",
+        "at": "2026-12-25T22:06:23.676Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1586080035901546658"
+      },
+      "id": "randomrewards_010c46",
+      "version": "20261225-175546",
+      "file": "mod_packages/randomrewards_010c46/randomrewards_010c46-20261225-175546.cwm",
+      "size": 518731,
+      "sha256": "0656a2015925d36743e661af42377dd89763628f4e5ae9f548285533fd3189f2",
+      "history": [
+        {
+          "version": "20261225-175546",
+          "changelog": "",
+          "published": "2026-12-25T22:06:23.676Z"
+        }
+      ],
+      "thumbnail": "mod_packages/randomrewards_010c46/thumbnail.png",
+      "thumbnailSha256": "37d035442cf22a0012cfb885f341de8bfe225ed82edba4abcfedb73a83b13636",
+      "collaborators": [
+        "1517688249525604375"
+      ],
+      "collaboratorNames": {
+        "1517688249525604375": "Gattara"
+      },
+      "testerAccounts": {
+        "562320216676106251": [
+          "19110f90d575dbeb",
+          "19c00703a7cd17e1"
+        ],
+        "1517688249525604375": [
+          "43b9b836560e366c"
+        ]
+      },
+      "collaboratorsCanSubmit": true
     },
     {
       "title": "Realism Mode",
