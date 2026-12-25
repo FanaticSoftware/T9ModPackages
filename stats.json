@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:09:04.816Z",
+  "generated": "2026-12-25T22:29:04.900Z",
   "mods": {
     "directors_cut": {
       "favorites": 285,
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 113,
+      "favorites": 114,
       "rating": {
         "count": 6,
         "average": 4.5
