@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T03:49:04.103Z",
+  "generated": "2026-12-25T03:59:04.111Z",
   "mods": {
     "directors_cut": {
       "favorites": 285,
@@ -38,14 +38,14 @@
       }
     },
     "zm_classic": {
-      "favorites": 603,
+      "favorites": 604,
       "rating": {
         "count": 46,
         "average": 4.9
       }
     },
     "aetheria": {
-      "favorites": 105,
+      "favorites": 106,
       "rating": {
         "count": 12,
         "average": 4.7
@@ -199,7 +199,7 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 44,
+      "favorites": 45,
       "rating": {
         "count": 6,
         "average": 4.7
