@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:06:24.088Z",
+  "generated": "2026-12-25T22:29:16.286Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -2321,6 +2321,52 @@
       ],
       "thumbnail": "mod_packages/nacht_survival_396e21/thumbnail.png",
       "thumbnailSha256": "1b12d023c0c2de86de8fe18239fae9048c028ef582d2381d4c1b97f370f3e60c",
+      "collaborators": []
+    },
+    {
+      "title": "Menu Easy To Use (UPDATED) CWZ",
+      "description": "This menu allows you to play zombies with a fun easy experience. You can invite a friend into a lobby and both have fun. The menu offers a variety of things to explore so have fun! Knife + Aim to open menu aim + shoot for up and down f to select",
+      "author": {
+        "discordName": "chasethebag._.",
+        "id": "980244022360678420",
+        "name": "chasethebag._."
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "e738a6a13f15a799d3534bd8ce9ce13f9d423ab20a6d7cf1bc5e61f343b5c31e",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 0,
+        "rules": "2026.09.26",
+        "summary": "clean, nothing flagged"
+      },
+      "settings": 0,
+      "tags": [],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-25T22:29:15.952Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1585512772555247620"
+      },
+      "id": "new_dd3415",
+      "version": "20261224-042147",
+      "file": "mod_packages/new_dd3415/new_dd3415-20261224-042147.cwm",
+      "size": 189714,
+      "sha256": "d547fd5187836bd19e65d4337794e574c3570688fa6907c2ea30e987edab2332",
+      "history": [
+        {
+          "version": "20261224-042147",
+          "changelog": "",
+          "published": "2026-12-25T22:29:15.952Z"
+        }
+      ],
+      "thumbnail": "mod_packages/new_dd3415/thumbnail.png",
+      "thumbnailSha256": "bcaeb71bf0a179c94958078e20cb873172ed7f6bf1a440b6984e4465e2cc4a80",
       "collaborators": []
     },
     {
