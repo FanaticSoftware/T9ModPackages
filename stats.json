@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T16:19:04.665Z",
+  "generated": "2026-12-25T16:59:04.692Z",
   "mods": {
     "directors_cut": {
       "favorites": 285,
@@ -10,7 +10,7 @@
       }
     },
     "boss_rush": {
-      "favorites": 114,
+      "favorites": 115,
       "rating": {
         "count": 14,
         "average": 4.8
