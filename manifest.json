@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:29:16.286Z",
+  "generated": "2026-12-25T22:35:13.331Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1376,6 +1376,58 @@
           "6e205dec500fa973"
         ]
       }
+    },
+    {
+      "title": "DOA 3 God Mode",
+      "description": "DOA 3 God Mode is a simple mod for Black Ops Cold War's Dead Ops Arcade 3 that automatically grants the player continuous invulnerability. This mod allows you to explore, practise and progress through the game without worrying about taking damage, while maintaining the original enemies, rounds and gameplay mechanics. God Mode activates automatically without requiring any additional input. Designed for solo gameplay.",
+      "author": {
+        "discordName": "bettapackazombie",
+        "id": "337348822768287747",
+        "name": "bettapackazombie"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "aad5b660e37e48d6bbd19c0e1d339bd4e8cc3d023c7392ac63348094b3b6028f",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 0,
+        "rules": "2026.09.26",
+        "summary": "clean, nothing flagged"
+      },
+      "settings": 0,
+      "tags": [
+        "Difficulty",
+        "Player Health / Downs",
+        "Dead Ops Arcade",
+        "Easy",
+        "Solo"
+      ],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-25T22:35:12.854Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1586149855515119780"
+      },
+      "id": "god_mode_doa_5ba72f",
+      "version": "20261225-223313",
+      "file": "mod_packages/god_mode_doa_5ba72f/god_mode_doa_5ba72f-20261225-223313.cwm",
+      "size": 632055,
+      "sha256": "65e7fcda566b588820229d21014b40a753d376f3eb78138c9c881f48daf7c31b",
+      "history": [
+        {
+          "version": "20261225-223313",
+          "changelog": "",
+          "published": "2026-12-25T22:35:12.854Z"
+        }
+      ],
+      "thumbnail": "mod_packages/god_mode_doa_5ba72f/thumbnail.png",
+      "thumbnailSha256": "6ef32d3b697d66050746764b0a1364b269de0fd29ac37e508b55a973f27c384a",
+      "collaborators": []
     },
     {
       "title": "Gun Game (WIP)",
