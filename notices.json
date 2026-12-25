@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:06:28.798Z",
+  "generated": "2026-12-25T22:07:01.367Z",
   "notices": [
+    {
+      "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
+      "status": "rejected",
+      "mod": "God Mode DOA",
+      "id": "god_mode_doa_5ba72f",
+      "version": "20261225-192640",
+      "reason": "Please use a non ai generated thumbnail",
+      "by": "saintvertigo",
+      "at": "2026-12-25T22:07:01.083Z"
+    },
     {
       "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
       "status": "approved",
@@ -2105,16 +2115,6 @@
       "reason": "**Junketsu** (@heart.of.hate) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T18:04:10.916Z"
-    },
-    {
-      "key": "a6dcb20c4da8a35dc324ff1c4c0845f51ddbb9c4a3985e8b590b41a92f3aad18",
-      "status": "collab",
-      "mod": "quick-restart",
-      "id": "quick_restart_9e740d",
-      "version": null,
-      "reason": "**FuryCanCrit** (@wafer.exe) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T17:52:28.646Z"
     }
   ]
 }
