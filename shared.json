@@ -370,15 +370,15 @@
       "updated": "2026-12-21T15:17:19.761Z"
     },
     "randomrewards_010c46": {
-      "file": "shared_projects/randomrewards_010c46/de41a77704440b74.cwm",
-      "size": 9073,
-      "sha256": "de41a77704440b7448072264c29b44fc77a71579dcccfea816cb5588153656b3",
-      "basedOn": "fc04e9afb48c5125bad81ccf2b1a4d505e6777c12c14170f85788c56b3a630d5",
-      "version": "1.0.0",
+      "file": "shared_projects/randomrewards_010c46/cda5b6d972e9bea5.cwm",
+      "size": 509761,
+      "sha256": "cda5b6d972e9bea558c7e8a0516be93d181a600260d0c098c93a02d521cc6c75",
+      "basedOn": "de41a77704440b7448072264c29b44fc77a71579dcccfea816cb5588153656b3",
+      "version": "20261225-175546",
       "files": 1,
       "by": "562320216676106251",
-      "updated": "2026-12-24T04:06:56.819Z"
+      "updated": "2026-12-25T18:00:35.881Z"
     }
   },
-  "generated": "2026-12-24T04:06:56.819Z"
+  "generated": "2026-12-25T18:00:35.881Z"
 }
