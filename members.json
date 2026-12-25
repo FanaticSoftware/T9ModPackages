@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T14:38:50.377Z",
+  "generated": "2026-12-25T17:38:50.173Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -5241,6 +5241,12 @@
       "modder": true
     },
     {
+      "id": "1586064672753189046",
+      "name": "Mtndewguzzler",
+      "username": "untraceable0717",
+      "modder": true
+    },
+    {
       "id": "762318947038658580",
       "name": "mudgie12",
       "username": "mudgie12",
@@ -6252,6 +6258,12 @@
       "id": "996520841267384481",
       "name": "requisbedsheet37",
       "username": "requisbedsheet37",
+      "modder": true
+    },
+    {
+      "id": "1328533824535269380",
+      "name": "Rex Eternus",
+      "username": "senchourex",
       "modder": true
     },
     {
