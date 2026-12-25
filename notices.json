@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:07:01.367Z",
+  "generated": "2026-12-25T22:29:20.166Z",
   "notices": [
+    {
+      "key": "d813230cb8778a2e1d222e0c205bdbdcc4e26eb2d76746e57837e6dbda4e4078",
+      "status": "approved",
+      "mod": "Menu Easy To Use (UPDATED) CWZ",
+      "id": "new_dd3415",
+      "version": "20261224-042147",
+      "progression": "off",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-25T22:29:19.997Z"
+    },
     {
       "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
       "status": "rejected",
@@ -2105,16 +2116,6 @@
       "reason": "**TheKillerManya** (@thekillermanya) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T18:32:05.028Z"
-    },
-    {
-      "key": "a6dcb20c4da8a35dc324ff1c4c0845f51ddbb9c4a3985e8b590b41a92f3aad18",
-      "status": "collab",
-      "mod": "quick-restart",
-      "id": "quick_restart_9e740d",
-      "version": null,
-      "reason": "**Junketsu** (@heart.of.hate) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T18:04:10.916Z"
     }
   ]
 }
