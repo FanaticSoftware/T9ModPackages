@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T00:38:50.114Z",
+  "generated": "2026-12-25T01:38:50.147Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -6604,7 +6604,7 @@
     },
     {
       "id": "449961075115425812",
-      "name": "scryo",
+      "name": "scryo claus",
       "username": "scryocat",
       "modder": true
     },
@@ -7674,6 +7674,12 @@
       "id": "553019037609754624",
       "name": "ᵀᵁᴿᴮᴼ (ᵖʳᵒᵈᵃˢᵗʳ⁰⁰)",
       "username": "turboo9424",
+      "modder": true
+    },
+    {
+      "id": "1171788041480847432",
+      "name": "Twitch YoGhxsty",
+      "username": "levih06",
       "modder": true
     },
     {
