@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T18:38:50.263Z",
+  "generated": "2026-12-25T19:38:50.281Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1038,6 +1038,12 @@
       "id": "337348822768287747",
       "name": "BettaPacKaZomBiE",
       "username": "bettapackazombie",
+      "modder": true
+    },
+    {
+      "id": "1436039917796069501",
+      "name": "BezerkGuy",
+      "username": "therizzler_god.",
       "modder": true
     },
     {
@@ -2301,12 +2307,6 @@
       "modder": true
     },
     {
-      "id": "234522547390119938",
-      "name": "Drax",
-      "username": "xdraxxis",
-      "modder": true
-    },
-    {
       "id": "453271102714806283",
       "name": "DrewT1997",
       "username": "redflexmodz",
@@ -2670,12 +2670,6 @@
       "id": "420091175261700098",
       "name": "FancyIsAPro",
       "username": "fancyisapro",
-      "modder": true
-    },
-    {
-      "id": "1436039917796069501",
-      "name": "FandomOfGuts",
-      "username": "therizzler_god.",
       "modder": true
     },
     {
@@ -3222,6 +3216,12 @@
       "id": "1285686525555642371",
       "name": "Grünertampon",
       "username": "zstazatata",
+      "modder": true
+    },
+    {
+      "id": "1532718063634485419",
+      "name": "GstRiley",
+      "username": "gstriley",
       "modder": true
     },
     {
@@ -7752,6 +7752,18 @@
       "id": "316886580000194561",
       "name": "Ultra",
       "username": "prodbyultra",
+      "modder": true
+    },
+    {
+      "id": "366391585728102401",
+      "name": "UncleDomD",
+      "username": "uncledomd",
+      "modder": true
+    },
+    {
+      "id": "1454690854168956985",
+      "name": "UncleDomD",
+      "username": "uncledomd_65446",
       "modder": true
     },
     {
