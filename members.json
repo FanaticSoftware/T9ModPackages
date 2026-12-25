@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T19:38:50.281Z",
+  "generated": "2026-12-25T20:38:50.402Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -5499,6 +5499,12 @@
       "modder": true
     },
     {
+      "id": "1484258305172832478",
+      "name": "Ninos Good Boy",
+      "username": "mir_ist_langweilig",
+      "modder": true
+    },
+    {
       "id": "583172927973883916",
       "name": "Nirty Diggers",
       "username": "heil_painter",
@@ -6114,12 +6120,6 @@
       "id": "1299784740584558655",
       "name": "ratslayerxd",
       "username": "ratslayerxd_88708",
-      "modder": true
-    },
-    {
-      "id": "1484258305172832478",
-      "name": "Raufasertapete",
-      "username": "mir_ist_langweilig",
       "modder": true
     },
     {
