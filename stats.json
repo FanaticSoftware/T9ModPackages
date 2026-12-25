@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T21:39:04.806Z",
+  "generated": "2026-12-25T22:09:04.816Z",
   "mods": {
     "directors_cut": {
       "favorites": 285,
@@ -248,7 +248,7 @@
       }
     },
     "classic_point_system_cc5eb4": {
-      "favorites": 26,
+      "favorites": 27,
       "rating": {
         "count": 2,
         "average": 2.8
@@ -416,7 +416,7 @@
       }
     },
     "legion_ac28e9": {
-      "favorites": 4,
+      "favorites": 5,
       "rating": {
         "count": 1,
         "average": 5
