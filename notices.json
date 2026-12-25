@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:29:20.166Z",
+  "generated": "2026-12-25T22:35:17.686Z",
   "notices": [
+    {
+      "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
+      "status": "approved",
+      "mod": "DOA 3 God Mode",
+      "id": "god_mode_doa_5ba72f",
+      "version": "20261225-223313",
+      "progression": "off",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-25T22:35:17.504Z"
+    },
     {
       "key": "d813230cb8778a2e1d222e0c205bdbdcc4e26eb2d76746e57837e6dbda4e4078",
       "status": "approved",
@@ -2106,16 +2117,6 @@
       "reason": "",
       "by": "saintvertigo",
       "at": "2026-09-27T20:23:49.702Z"
-    },
-    {
-      "key": "a6dcb20c4da8a35dc324ff1c4c0845f51ddbb9c4a3985e8b590b41a92f3aad18",
-      "status": "collab",
-      "mod": "quick-restart",
-      "id": "quick_restart_9e740d",
-      "version": null,
-      "reason": "**TheKillerManya** (@thekillermanya) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T18:32:05.028Z"
     }
   ]
 }
