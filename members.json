@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T11:38:50.281Z",
+  "generated": "2026-12-26T14:38:50.411Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -60,6 +60,12 @@
       "id": "734635435950735461",
       "name": "? Char ?",
       "username": "ughhhhstttoopppp",
+      "modder": true
+    },
+    {
+      "id": "1368618680073584642",
+      "name": "¿",
+      "username": "pkwq",
       "modder": true
     },
     {
@@ -204,12 +210,6 @@
       "id": "848217923168239636",
       "name": "⁺Roxas⋆",
       "username": "sora_935115",
-      "modder": true
-    },
-    {
-      "id": "1368618680073584642",
-      "name": "×",
-      "username": "pkwq",
       "modder": true
     },
     {
