@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T01:17:18.002Z",
+  "generated": "2026-12-26T03:05:21.307Z",
   "notices": [
+    {
+      "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
+      "status": "approved",
+      "mod": "Random Rewards",
+      "id": "randomrewards_010c46",
+      "version": "20261226-012240",
+      "progression": "allowed",
+      "reason": "",
+      "by": "saintvertigo",
+      "at": "2026-12-26T03:05:21.150Z"
+    },
     {
       "key": "267433207fd4c2e56ec06929538ad11ca81cddcf8aeb4a640b3db6950b2039ed",
       "status": "collab",
@@ -2107,16 +2118,6 @@
       "reason": "",
       "by": "saintvertigo",
       "at": "2026-09-27T21:36:19.504Z"
-    },
-    {
-      "key": "a6dcb20c4da8a35dc324ff1c4c0845f51ddbb9c4a3985e8b590b41a92f3aad18",
-      "status": "collab",
-      "mod": "quick-restart",
-      "id": "quick_restart_9e740d",
-      "version": null,
-      "reason": "**Hypemilk** (@hypemilk_720) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T21:08:05.047Z"
     }
   ]
 }
