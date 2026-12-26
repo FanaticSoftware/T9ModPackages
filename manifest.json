@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T03:05:16.409Z",
+  "generated": "2026-12-26T03:37:58.964Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -2989,7 +2989,7 @@
     },
     {
       "title": "Random Rewards",
-      "description": "I created RandomRewards to make Zombies camo grinding more enjoyable. I really like the Holiday Mod, but the pumpkin heads can make certain weapon challenges more difficult, especially with sniper rifles and melee weapons.\n\nRandomRewards provides similar benefits while maintaining the traditional Zombies experience. Armor upgrades, armor refills, Pack-a-Punch upgrades, ammo refills, and Insta-Kill power-ups are randomly awarded as you play and eliminate zombies.\n\nThe mod is designed for both solo and private co-op matches, with balanced rewards that help players progress through the rounds without taking away the fun of the game.",
+      "description": "I created RandomRewards to make Zombies camo grinding more enjoyable. Inspired by the Holiday Mod, RandomRewards offers similar gameplay benefits without the pumpkin-headed zombies that can make certain weapon challenges more difficult, especially with sniper rifles and melee weapons.\n\nArmor upgrades, armor refills, Pack-a-Punch upgrades, and ammo refills are randomly awarded as you play and eliminate zombies.\n\nDesigned for both solo and private co-op matches, RandomRewards makes Zombies more accessible and enjoyable while maintaining the traditional gameplay experience.\n\n**Progression enabled and approved by the T9 moderation team.**\n\nHappy camo grinding!",
       "author": {
         "discordName": "kevingy",
         "id": "562320216676106251",
@@ -3018,20 +3018,25 @@
         "Solo",
         "Co-op"
       ],
-      "changelog": "",
+      "changelog": "Removed mention of insta-kill in the description. No code changes.",
       "highAlerts": [],
       "approved": {
         "by": "saintvertigo",
         "byId": "684408486456852481",
-        "at": "2026-12-26T03:05:16.129Z",
-        "thread": "https://discord.com/channels/1538475911203266600/1586192501289783321"
+        "at": "2026-12-26T03:37:58.482Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1586225020009447450"
       },
       "id": "randomrewards_010c46",
-      "version": "20261226-012240",
-      "file": "mod_packages/randomrewards_010c46/randomrewards_010c46-20261226-012240.cwm",
-      "size": 511525,
-      "sha256": "d009575cebe5ab0b509bbda74d9b57229b651ddaed419097054ec77f6245c123",
+      "version": "20261226-033203",
+      "file": "mod_packages/randomrewards_010c46/randomrewards_010c46-20261226-033203.cwm",
+      "size": 511678,
+      "sha256": "dc7a78721a86f0dd875c2eb00337a64cd77188ffd780d60640802bc653a14191",
       "history": [
+        {
+          "version": "20261226-033203",
+          "changelog": "Removed mention of insta-kill in the description. No code changes.",
+          "published": "2026-12-26T03:37:58.482Z"
+        },
         {
           "version": "20261226-012240",
           "changelog": "",
