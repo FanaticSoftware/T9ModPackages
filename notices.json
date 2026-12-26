@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:35:17.686Z",
+  "generated": "2026-12-26T01:17:18.002Z",
   "notices": [
+    {
+      "key": "267433207fd4c2e56ec06929538ad11ca81cddcf8aeb4a640b3db6950b2039ed",
+      "status": "collab",
+      "mod": "Random Rewards",
+      "id": "randomrewards_010c46",
+      "version": null,
+      "reason": "This mod has been taken down and is no longer published. You are still a co-author, your copy stays, and the shared copy is still there.",
+      "by": "",
+      "at": "2026-12-26T01:17:17.766Z"
+    },
     {
       "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
       "status": "approved",
@@ -2107,16 +2117,6 @@
       "reason": "**Hypemilk** (@hypemilk_720) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T21:08:05.047Z"
-    },
-    {
-      "key": "9be12ea475b98008655993b9ec88410c5079dd3e4b6b6f91c15d84746bd24661",
-      "status": "approved",
-      "mod": "Nacht Only (Die Maschine)",
-      "id": "dm_nacht_74d31a",
-      "version": "20260927-201229",
-      "reason": "",
-      "by": "saintvertigo",
-      "at": "2026-09-27T20:23:49.702Z"
     }
   ]
 }
