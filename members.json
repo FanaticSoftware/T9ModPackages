@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T02:38:50.275Z",
+  "generated": "2026-12-26T06:38:50.497Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -7608,6 +7608,12 @@
       "id": "316348090766589953",
       "name": "TRESOP",
       "username": "tresop",
+      "modder": true
+    },
+    {
+      "id": "126435961654476800",
+      "name": "TrexNMT",
+      "username": "trexnmt",
       "modder": true
     },
     {
