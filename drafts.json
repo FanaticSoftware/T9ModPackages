@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T01:17:12.906Z",
+  "generated": "2026-12-26T03:05:16.409Z",
   "drafts": [
     {
       "id": "1_e59066",
@@ -341,35 +341,6 @@
       "lastVersion": "20260922-234824",
       "unpublishedBy": "279815318434480139",
       "collaboratorsCanSubmit": true
-    },
-    {
-      "id": "randomrewards_010c46",
-      "title": "Random Rewards",
-      "author": {
-        "id": "562320216676106251",
-        "name": "kevingy"
-      },
-      "collaborators": [
-        "1517688249525604375"
-      ],
-      "collaboratorNames": {
-        "1517688249525604375": "Gattara"
-      },
-      "testerAccounts": {
-        "562320216676106251": [
-          "19110f90d575dbeb",
-          "19c00703a7cd17e1"
-        ],
-        "1517688249525604375": [
-          "43b9b836560e366c"
-        ]
-      },
-      "collaboratorsCanSubmit": true,
-      "claimed": "2026-12-25T22:06:23.676Z",
-      "updated": "2026-12-26T01:17:12.906Z",
-      "unpublished": "2026-12-26T01:17:12.906Z",
-      "lastVersion": "20261225-175546",
-      "unpublishedBy": "562320216676106251"
     },
     {
       "id": "spawn_fix_6449f1",
