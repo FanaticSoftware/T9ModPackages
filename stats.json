@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T03:19:04.970Z",
+  "generated": "2026-12-26T04:09:04.996Z",
   "mods": {
     "directors_cut": {
       "favorites": 286,
       "rating": {
-        "count": 22,
+        "count": 23,
         "average": 5
       }
     },
@@ -26,7 +26,7 @@
     "holiday_events": {
       "favorites": 193,
       "rating": {
-        "count": 22,
+        "count": 23,
         "average": 4.9
       }
     },
@@ -54,8 +54,8 @@
     "t9_bots": {
       "favorites": 114,
       "rating": {
-        "count": 6,
-        "average": 4.5
+        "count": 7,
+        "average": 4.6
       }
     },
     "replace_zombies_early_wip": {
@@ -117,7 +117,7 @@
     "start_with_chrysal_456002": {
       "favorites": 125,
       "rating": {
-        "count": 13,
+        "count": 14,
         "average": 5
       }
     },
@@ -222,7 +222,7 @@
     "wall_jump_20261002": {
       "favorites": 79,
       "rating": {
-        "count": 4,
+        "count": 5,
         "average": 4.9
       }
     },
