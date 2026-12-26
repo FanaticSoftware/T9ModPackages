@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T06:38:50.497Z",
+  "generated": "2026-12-26T08:38:50.298Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -6846,6 +6846,12 @@
       "id": "1032513362933854259",
       "name": "SKILLZ1 GAMING",
       "username": "youtube.skillz",
+      "modder": true
+    },
+    {
+      "id": "352482610070552588",
+      "name": "Skittles",
+      "username": "1skt",
       "modder": true
     },
     {
