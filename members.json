@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T15:38:50.604Z",
+  "generated": "2026-12-26T20:38:50.453Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -6466,7 +6466,7 @@
     },
     {
       "id": "343287756270731264",
-      "name": "S IGuess (Jolly)",
+      "name": "S IGuess",
       "username": "siguess420",
       "modder": true
     },
