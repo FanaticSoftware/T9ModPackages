@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T03:37:58.964Z",
+  "generated": "2026-12-26T08:25:41.365Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -2989,7 +2989,7 @@
     },
     {
       "title": "Random Rewards",
-      "description": "I created RandomRewards to make Zombies camo grinding more enjoyable. Inspired by the Holiday Mod, RandomRewards offers similar gameplay benefits without the pumpkin-headed zombies that can make certain weapon challenges more difficult, especially with sniper rifles and melee weapons.\n\nArmor upgrades, armor refills, Pack-a-Punch upgrades, and ammo refills are randomly awarded as you play and eliminate zombies.\n\nDesigned for both solo and private co-op matches, RandomRewards makes Zombies more accessible and enjoyable while maintaining the traditional gameplay experience.\n\n**Progression enabled and approved by the T9 moderation team.**\n\nHappy camo grinding!",
+      "description": "I created Random Rewards to make Zombies camo grinding more enjoyable. Inspired by the Holiday Mod, Random Rewards offers similar gameplay benefits without the pumpkin-headed zombies that can make certain weapon challenges more difficult, especially with sniper rifles and melee weapons.\n\nArmor upgrades, armor refills, Pack-a-Punch upgrades, and ammo refills are randomly awarded as you play and eliminate zombies.\n\nDesigned for both solo and private co-op matches, RandomRewards makes Zombies more accessible and enjoyable while maintaining the traditional gameplay experience.\n\n**Progression enabled and approved by the T9 moderation team.**\n\nHappy camo grinding!",
       "author": {
         "discordName": "kevingy",
         "id": "562320216676106251",
@@ -2997,7 +2997,7 @@
       },
       "publishedBy": null,
       "developer": false,
-      "sourceSha256": "3ac75c674e3c741f5c51f3623400bb8d1778c767a045979c3f125c144b7bde89",
+      "sourceSha256": "1fb82c7e6691b76f9afedec5059a75845098208d0de10ba7604efb0d43986ee8",
       "scan": {
         "critical": 0,
         "high": 0,
@@ -3018,20 +3018,25 @@
         "Solo",
         "Co-op"
       ],
-      "changelog": "Removed mention of insta-kill in the description. No code changes.",
+      "changelog": "Fixed compatibility with T9 Bots. AI-controlled teammates are excluded from randomized rewards.",
       "highAlerts": [],
       "approved": {
         "by": "saintvertigo",
         "byId": "684408486456852481",
-        "at": "2026-12-26T03:37:58.482Z",
-        "thread": "https://discord.com/channels/1538475911203266600/1586225020009447450"
+        "at": "2026-12-26T08:25:40.949Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1586297119793221788"
       },
       "id": "randomrewards_010c46",
-      "version": "20261226-033203",
-      "file": "mod_packages/randomrewards_010c46/randomrewards_010c46-20261226-033203.cwm",
-      "size": 511678,
-      "sha256": "dc7a78721a86f0dd875c2eb00337a64cd77188ffd780d60640802bc653a14191",
+      "version": "20261226-081831",
+      "file": "mod_packages/randomrewards_010c46/randomrewards_010c46-20261226-081831.cwm",
+      "size": 512067,
+      "sha256": "d6f1265f8856aabde934e01b1c5c0b8abe37848c736c4b03a581c7f670f5d82e",
       "history": [
+        {
+          "version": "20261226-081831",
+          "changelog": "Fixed compatibility with T9 Bots. AI-controlled teammates are excluded from randomized rewards.",
+          "published": "2026-12-26T08:25:40.949Z"
+        },
         {
           "version": "20261226-033203",
           "changelog": "Removed mention of insta-kill in the description. No code changes.",
