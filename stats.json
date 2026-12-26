@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T20:09:05.726Z",
+  "generated": "2026-12-26T21:19:05.898Z",
   "mods": {
     "directors_cut": {
-      "favorites": 286,
+      "favorites": 287,
       "rating": {
         "count": 23,
         "average": 5
@@ -38,7 +38,7 @@
       }
     },
     "zm_classic": {
-      "favorites": 606,
+      "favorites": 607,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -59,7 +59,7 @@
       }
     },
     "replace_zombies_early_wip": {
-      "favorites": 55,
+      "favorites": 56,
       "rating": {
         "count": 8,
         "average": 5
@@ -129,7 +129,7 @@
       }
     },
     "nacht_survival_396e21": {
-      "favorites": 66,
+      "favorites": 67,
       "rating": {
         "count": 6,
         "average": 4.8
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 79,
+      "favorites": 80,
       "rating": {
         "count": 5,
         "average": 4.9
