@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T03:05:21.307Z",
+  "generated": "2026-12-26T03:38:03.648Z",
   "notices": [
+    {
+      "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
+      "status": "approved",
+      "mod": "Random Rewards",
+      "id": "randomrewards_010c46",
+      "version": "20261226-033203",
+      "progression": "allowed",
+      "reason": "",
+      "by": "saintvertigo",
+      "at": "2026-12-26T03:38:03.496Z"
+    },
     {
       "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
       "status": "approved",
@@ -2108,16 +2119,6 @@
       "reason": "",
       "by": "saintvertigo",
       "at": "2026-09-27T21:45:25.893Z"
-    },
-    {
-      "key": "9be12ea475b98008655993b9ec88410c5079dd3e4b6b6f91c15d84746bd24661",
-      "status": "approved",
-      "mod": "Nacht Only (Die Maschine)",
-      "id": "dm_nacht_74d31a",
-      "version": "20260927-213104",
-      "reason": "",
-      "by": "saintvertigo",
-      "at": "2026-09-27T21:36:19.504Z"
     }
   ]
 }
