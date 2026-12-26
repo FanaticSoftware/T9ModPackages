@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T21:29:05.834Z",
+  "generated": "2026-12-26T22:19:05.903Z",
   "mods": {
     "directors_cut": {
       "favorites": 287,
@@ -73,7 +73,7 @@
       }
     },
     "day_night": {
-      "favorites": 113,
+      "favorites": 114,
       "rating": {
         "count": 10,
         "average": 4.9
