@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T12:29:06.645Z",
+  "generated": "2026-12-27T15:49:06.817Z",
   "mods": {
     "directors_cut": {
       "favorites": 288,
@@ -31,14 +31,14 @@
       }
     },
     "realism_mode": {
-      "favorites": 53,
+      "favorites": 52,
       "rating": {
         "count": 4,
         "average": 5
       }
     },
     "zm_classic": {
-      "favorites": 610,
+      "favorites": 609,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 114,
+      "favorites": 115,
       "rating": {
         "count": 7,
         "average": 4.6
@@ -164,7 +164,7 @@
       }
     },
     "quick_restart_9e740d": {
-      "favorites": 41,
+      "favorites": 42,
       "rating": {
         "count": 2,
         "average": 2.8
@@ -269,21 +269,21 @@
       }
     },
     "test_a8804f": {
-      "favorites": 47,
+      "favorites": 48,
       "rating": {
         "count": 6,
         "average": 5
       }
     },
     "weapon_mod_51daaf": {
-      "favorites": 33,
+      "favorites": 34,
       "rating": {
         "count": 8,
         "average": 4.6
       }
     },
     "starting_room_9e62af": {
-      "favorites": 26,
+      "favorites": 27,
       "rating": {
         "count": 1,
         "average": 5
@@ -339,7 +339,7 @@
       }
     },
     "horror_mode_1b2e66": {
-      "favorites": 23,
+      "favorites": 24,
       "rating": {
         "count": 2,
         "average": 5
@@ -374,7 +374,7 @@
       }
     },
     "rouge_run_87efcf": {
-      "favorites": 28,
+      "favorites": 29,
       "rating": {
         "count": 3,
         "average": 5
@@ -465,7 +465,7 @@
       }
     },
     "all_skills_tier_v_aab5e6": {
-      "favorites": 3,
+      "favorites": 4,
       "rating": {
         "count": 1,
         "average": 5
@@ -497,6 +497,13 @@
       "rating": {
         "count": 1,
         "average": 5
+      }
+    },
+    "boss_rush_fixed": {
+      "favorites": 1,
+      "rating": {
+        "count": 0,
+        "average": 0
       }
     }
   }
