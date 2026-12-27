@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T17:38:50.458Z",
+  "generated": "2026-12-27T18:38:50.662Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -939,6 +939,12 @@
       "modder": true
     },
     {
+      "id": "1035377547040534578",
+      "name": "Bank Of Isreal",
+      "username": "just_ikea",
+      "modder": true
+    },
+    {
       "id": "584316235991220235",
       "name": "𝘣𝘢𝘳𝘵𝘦𝘯𝘥𝘦𝘳𝘫𝘰",
       "username": "waifubartender333",
@@ -1440,6 +1446,12 @@
       "id": "705922470795804741",
       "name": "C₂₂H₂₈N₂O",
       "username": "universalfentdealer",
+      "modder": true
+    },
+    {
+      "id": "419641219497459712",
+      "name": "C901050",
+      "username": "cam901050",
       "modder": true
     },
     {
@@ -4770,12 +4782,6 @@
       "id": "356183590024773633",
       "name": "Luxxx",
       "username": "basedluxxidityy",
-      "modder": true
-    },
-    {
-      "id": "1035377547040534578",
-      "name": "LvL8814Mario",
-      "username": "just_ikea",
       "modder": true
     },
     {
