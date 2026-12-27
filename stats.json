@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T00:59:06.136Z",
+  "generated": "2026-12-27T02:09:06.245Z",
   "mods": {
     "directors_cut": {
       "favorites": 288,
@@ -157,7 +157,7 @@
       }
     },
     "zombyrdom_411e72": {
-      "favorites": 5,
+      "favorites": 6,
       "rating": {
         "count": 1,
         "average": 5
@@ -199,7 +199,7 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 45,
+      "favorites": 46,
       "rating": {
         "count": 6,
         "average": 4.7
