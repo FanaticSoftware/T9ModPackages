@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T00:09:06.073Z",
+  "generated": "2026-12-27T00:19:06.082Z",
   "mods": {
     "directors_cut": {
-      "favorites": 287,
+      "favorites": 288,
       "rating": {
         "count": 23,
         "average": 5
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 193,
+      "favorites": 194,
       "rating": {
         "count": 23,
         "average": 4.9
@@ -38,7 +38,7 @@
       }
     },
     "zm_classic": {
-      "favorites": 607,
+      "favorites": 608,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -115,7 +115,7 @@
       }
     },
     "start_with_chrysal_456002": {
-      "favorites": 125,
+      "favorites": 126,
       "rating": {
         "count": 14,
         "average": 5
@@ -129,7 +129,7 @@
       }
     },
     "nacht_survival_396e21": {
-      "favorites": 67,
+      "favorites": 68,
       "rating": {
         "count": 6,
         "average": 4.8
@@ -269,7 +269,7 @@
       }
     },
     "test_a8804f": {
-      "favorites": 46,
+      "favorites": 47,
       "rating": {
         "count": 6,
         "average": 5
