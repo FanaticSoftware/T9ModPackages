@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T15:49:06.817Z",
+  "generated": "2026-12-27T15:59:06.768Z",
   "mods": {
     "directors_cut": {
       "favorites": 288,
@@ -248,7 +248,7 @@
       }
     },
     "classic_point_system_cc5eb4": {
-      "favorites": 27,
+      "favorites": 28,
       "rating": {
         "count": 2,
         "average": 2.8
@@ -423,7 +423,7 @@
       }
     },
     "tier_v_perks_field_upgrades": {
-      "favorites": 23,
+      "favorites": 24,
       "rating": {
         "count": 1,
         "average": 5
@@ -465,7 +465,7 @@
       }
     },
     "all_skills_tier_v_aab5e6": {
-      "favorites": 4,
+      "favorites": 3,
       "rating": {
         "count": 1,
         "average": 5
