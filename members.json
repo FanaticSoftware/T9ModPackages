@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T18:38:50.662Z",
+  "generated": "2026-12-27T19:38:50.520Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -7362,6 +7362,12 @@
       "id": "480010978872786945",
       "name": "Tartarsus",
       "username": "tartarsus842",
+      "modder": true
+    },
+    {
+      "id": "148216141486096384",
+      "name": "Tax",
+      "username": "itstax",
       "modder": true
     },
     {
