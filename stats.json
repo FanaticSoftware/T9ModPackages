@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T18:39:06.960Z",
+  "generated": "2026-12-27T20:19:07.037Z",
   "mods": {
     "directors_cut": {
       "favorites": 289,
@@ -283,7 +283,7 @@
       }
     },
     "starting_room_9e62af": {
-      "favorites": 27,
+      "favorites": 28,
       "rating": {
         "count": 1,
         "average": 5
