@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T21:39:07.089Z",
+  "generated": "2026-12-27T22:39:07.148Z",
   "mods": {
     "directors_cut": {
       "favorites": 289,
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 194,
+      "favorites": 195,
       "rating": {
         "count": 23,
         "average": 4.9
@@ -73,7 +73,7 @@
       }
     },
     "day_night": {
-      "favorites": 114,
+      "favorites": 115,
       "rating": {
         "count": 10,
         "average": 4.9
@@ -353,7 +353,7 @@
       }
     },
     "camo_changer_f68027": {
-      "favorites": 53,
+      "favorites": 54,
       "rating": {
         "count": 2,
         "average": 5
@@ -444,7 +444,7 @@
       }
     },
     "the_ballistics_lab_752ac7": {
-      "favorites": 4,
+      "favorites": 5,
       "rating": {
         "count": 0,
         "average": 0
