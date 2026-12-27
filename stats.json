@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T20:19:07.037Z",
+  "generated": "2026-12-27T20:29:07.145Z",
   "mods": {
     "directors_cut": {
       "favorites": 289,
@@ -122,7 +122,7 @@
       }
     },
     "hide_hud_24d1a2": {
-      "favorites": 49,
+      "favorites": 50,
       "rating": {
         "count": 5,
         "average": 4.1
