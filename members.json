@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T05:38:50.603Z",
+  "generated": "2026-12-28T07:38:50.597Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -936,12 +936,6 @@
       "id": "768616196529848321",
       "name": "bananaaaaa",
       "username": "bananaaaaa6009",
-      "modder": true
-    },
-    {
-      "id": "1035377547040534578",
-      "name": "Bank Of Isreal",
-      "username": "just_ikea",
       "modder": true
     },
     {
@@ -4275,6 +4269,12 @@
       "modder": true
     },
     {
+      "id": "1013846950728171550",
+      "name": "KeyVault",
+      "username": "mr_nxe",
+      "modder": true
+    },
+    {
       "id": "883088947067113472",
       "name": "kh.f2",
       "username": "kh.f2",
@@ -5208,12 +5208,6 @@
       "id": "263824967521665034",
       "name": "Mr Darkness",
       "username": "burgher_boy",
-      "modder": true
-    },
-    {
-      "id": "1013846950728171550",
-      "name": "Mr Nxe",
-      "username": "mr_nxe",
       "modder": true
     },
     {
@@ -8106,6 +8100,12 @@
       "id": "530550371915923457",
       "name": "WetLikeImLuis",
       "username": "wetlikeimluis",
+      "modder": true
+    },
+    {
+      "id": "1035377547040534578",
+      "name": "WhenIHearMusicItMakesMeDance",
+      "username": "just_ikea",
       "modder": true
     },
     {
