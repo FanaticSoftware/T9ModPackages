@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T07:38:50.597Z",
+  "generated": "2026-12-28T18:38:50.598Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1762,7 +1762,7 @@
     },
     {
       "id": "384362343737327616",
-      "name": "comicat",
+      "name": "Comicat",
       "username": "comicat0",
       "modder": true
     },
@@ -1806,6 +1806,12 @@
       "id": "668108410440646656",
       "name": "coxburg",
       "username": "coxburg",
+      "modder": true
+    },
+    {
+      "id": "1302016597426307155",
+      "name": "ᶜᵒᶻⁱ",
+      "username": "cozi_the_fella",
       "modder": true
     },
     {
@@ -3630,6 +3636,12 @@
       "id": "402956504417828869",
       "name": "IroncladFlame8",
       "username": "ironcladflame8",
+      "modder": true
+    },
+    {
+      "id": "1398643693484769284",
+      "name": "𝖎𝖗𝖛𝖕𝖔",
+      "username": "irvpo",
       "modder": true
     },
     {
