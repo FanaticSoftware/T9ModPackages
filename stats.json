@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T14:09:07.854Z",
+  "generated": "2026-12-28T14:19:07.850Z",
   "mods": {
     "directors_cut": {
       "favorites": 290,
@@ -17,7 +17,7 @@
       }
     },
     "onslaught_survival": {
-      "favorites": 170,
+      "favorites": 171,
       "rating": {
         "count": 13,
         "average": 4.8
@@ -115,7 +115,7 @@
       }
     },
     "start_with_chrysal_456002": {
-      "favorites": 129,
+      "favorites": 130,
       "rating": {
         "count": 14,
         "average": 5
@@ -360,7 +360,7 @@
       }
     },
     "cold_war_randomizer_782805": {
-      "favorites": 4,
+      "favorites": 5,
       "rating": {
         "count": 0,
         "average": 0
@@ -374,7 +374,7 @@
       }
     },
     "rouge_run_87efcf": {
-      "favorites": 30,
+      "favorites": 31,
       "rating": {
         "count": 3,
         "average": 5
@@ -493,7 +493,7 @@
       }
     },
     "randomrewards_010c46": {
-      "favorites": 2,
+      "favorites": 3,
       "rating": {
         "count": 1,
         "average": 5
