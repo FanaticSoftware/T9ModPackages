@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T03:19:07.294Z",
+  "generated": "2026-12-28T03:59:07.302Z",
   "mods": {
     "directors_cut": {
       "favorites": 289,
@@ -52,7 +52,7 @@
       }
     },
     "t9_bots": {
-      "favorites": 115,
+      "favorites": 116,
       "rating": {
         "count": 7,
         "average": 4.6
@@ -178,7 +178,7 @@
       }
     },
     "two_weapons_ca99d3": {
-      "favorites": 17,
+      "favorites": 18,
       "rating": {
         "count": 0,
         "average": 0
@@ -332,7 +332,7 @@
       }
     },
     "missing_onslaught_maps_f8798d": {
-      "favorites": 41,
+      "favorites": 42,
       "rating": {
         "count": 2,
         "average": 5
