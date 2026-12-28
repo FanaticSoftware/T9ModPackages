@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T22:39:07.148Z",
+  "generated": "2026-12-28T00:09:07.216Z",
   "mods": {
     "directors_cut": {
       "favorites": 289,
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 195,
+      "favorites": 196,
       "rating": {
         "count": 23,
         "average": 4.9
@@ -115,7 +115,7 @@
       }
     },
     "start_with_chrysal_456002": {
-      "favorites": 128,
+      "favorites": 129,
       "rating": {
         "count": 14,
         "average": 5
@@ -199,7 +199,7 @@
       }
     },
     "horde_mod_6a1b9c": {
-      "favorites": 46,
+      "favorites": 47,
       "rating": {
         "count": 6,
         "average": 4.7
@@ -220,7 +220,7 @@
       }
     },
     "wall_jump_20261002": {
-      "favorites": 80,
+      "favorites": 81,
       "rating": {
         "count": 5,
         "average": 4.9
@@ -493,7 +493,7 @@
       }
     },
     "randomrewards_010c46": {
-      "favorites": 1,
+      "favorites": 2,
       "rating": {
         "count": 1,
         "average": 5
