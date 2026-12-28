@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T08:25:45.772Z",
+  "generated": "2026-12-28T09:09:10.057Z",
   "notices": [
+    {
+      "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
+      "status": "approved",
+      "mod": "First Room Box Challenge",
+      "id": "first_room_box_challen_3f372f",
+      "version": "20261228-090415",
+      "progression": "allowed",
+      "reason": "",
+      "by": "saintvertigo",
+      "at": "2026-12-28T09:09:09.891Z"
+    },
     {
       "key": "a0f33aafab43572a0753df28c4cc41728e70f651dd11589029473c8c7f71b03b",
       "status": "approved",
@@ -2110,16 +2121,6 @@
       "reason": "**ItsJonathan** (@itsjonathan08) accepted your invitation and is now a co-author.",
       "by": "",
       "at": "2026-09-27T23:59:42.646Z"
-    },
-    {
-      "key": "9be12ea475b98008655993b9ec88410c5079dd3e4b6b6f91c15d84746bd24661",
-      "status": "approved",
-      "mod": "Nacht Only (Die Maschine)",
-      "id": "dm_nacht_74d31a",
-      "version": "20260927-233533",
-      "reason": "",
-      "by": "saintvertigo",
-      "at": "2026-09-27T23:47:40.939Z"
     }
   ]
 }
