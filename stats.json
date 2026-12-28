@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T00:09:07.216Z",
+  "generated": "2026-12-28T02:19:07.319Z",
   "mods": {
     "directors_cut": {
       "favorites": 289,
@@ -17,7 +17,7 @@
       }
     },
     "onslaught_survival": {
-      "favorites": 169,
+      "favorites": 170,
       "rating": {
         "count": 13,
         "average": 4.8
@@ -38,7 +38,7 @@
       }
     },
     "zm_classic": {
-      "favorites": 609,
+      "favorites": 610,
       "rating": {
         "count": 46,
         "average": 4.9
@@ -465,7 +465,7 @@
       }
     },
     "all_skills_tier_v_aab5e6": {
-      "favorites": 3,
+      "favorites": 4,
       "rating": {
         "count": 1,
         "average": 5
