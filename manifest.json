@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T08:25:41.365Z",
+  "generated": "2026-12-28T09:09:04.481Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1314,6 +1314,65 @@
       ],
       "thumbnail": "mod_packages/firebase_z_mimic_step_skip_fd4bc0/thumbnail.png",
       "thumbnailSha256": "5c0c4ca2859a164060d126f5204bca806ab78a73745922990639914a72259115",
+      "collaborators": []
+    },
+    {
+      "title": "First Room Box Challenge",
+      "description": "First Room Box Challenge — V1.0.0\n\nSurvive in the starting area of Die Maschine, where the Mystery Box determines your fate every round.\n\nChallenge Rules:\n\nStart with fists and 2,500 Essence.\n\nYou MUST hit the Mystery Box every round.\n\nOnly one Mystery Box spin is permitted per round.\n\nAt the end of every round, your weapon, ammo mod, weapon rarity and Pack-a-Punch upgrades are removed.\n\nEvery Mystery Box weapon receives randomized rarity, Pack-a-Punch upgrades and an ammo mod.\n\nArmor is retained between rounds.\n\nManual weapon rarity upgrades are disabled.\n\nStarting room exits are permanently locked.\n\nCrafting and loot drops are restricted.\n\nAdditional Features:\n\nArsenal available in the starting area.\n\nDer Wunderfizz available in the starting area.\n\nBoth machines are accessible without turning on the power.\n\nCompatibility:\n\nMap: Die Maschine\n\nMode: Solo\n\nDifficulty: Hard\n\nHow long can you survive when the Mystery Box decides your fate every round?",
+      "author": {
+        "discordName": "bettapackazombie",
+        "id": "337348822768287747",
+        "name": "bettapackazombie"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "c8896cdd5052e02231a0d5e1bcd437a0af903ab47e14d70d121b698c3ea90f50",
+      "scan": {
+        "critical": 0,
+        "high": 1,
+        "low": 0,
+        "medium": 25,
+        "rules": "2026.09.26",
+        "summary": "1 high, 25 medium"
+      },
+      "settings": 0,
+      "tags": [
+        "Challenge / Custom Rules",
+        "Weapons",
+        "Perks",
+        "Pack-a-Punch",
+        "Mystery Box",
+        "Wall Buys",
+        "Points / Economy",
+        "Scorestreaks",
+        "Armor / Rarity",
+        "Salvage / Crafting",
+        "Die Maschine",
+        "Hard",
+        "Solo"
+      ],
+      "changelog": "",
+      "highAlerts": [],
+      "approved": {
+        "by": "saintvertigo",
+        "byId": "684408486456852481",
+        "at": "2026-12-28T09:09:03.979Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1587033440900096104"
+      },
+      "id": "first_room_box_challen_3f372f",
+      "version": "20261228-090415",
+      "file": "mod_packages/first_room_box_challen_3f372f/first_room_box_challen_3f372f-20261228-090415.cwm",
+      "size": 1348513,
+      "sha256": "14a96c6c74c74c5e4a1ad0b4ecddf5e0eb391d745bdbbdd018a92c57be5db154",
+      "history": [
+        {
+          "version": "20261228-090415",
+          "changelog": "",
+          "published": "2026-12-28T09:09:03.979Z"
+        }
+      ],
+      "thumbnail": "mod_packages/first_room_box_challen_3f372f/thumbnail.png",
+      "thumbnailSha256": "c71c86c5b48a33d83c72bfb5b79b04adfce8dff96755003994512aa8b921aa9b",
       "collaborators": []
     },
     {
