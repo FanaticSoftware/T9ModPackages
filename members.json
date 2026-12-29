@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T23:38:50.685Z",
+  "generated": "2026-12-29T00:38:51.453Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -414,6 +414,12 @@
       "id": "715188277153497112",
       "name": "๕ฮیэห",
       "username": "casen.nobody",
+      "modder": true
+    },
+    {
+      "id": "1562398811416952863",
+      "name": "67kid",
+      "username": "67kid01412",
       "modder": true
     },
     {
@@ -6906,6 +6912,12 @@
       "id": "171682946896363520",
       "name": "Skorm",
       "username": "skormory",
+      "modder": true
+    },
+    {
+      "id": "666379932816900121",
+      "name": "skwish",
+      "username": "skwishu",
       "modder": true
     },
     {
