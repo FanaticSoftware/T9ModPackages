@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T02:42:04.479Z",
+  "generated": "2026-12-29T02:42:40.365Z",
   "invites": [
-    {
-      "key": "66194f0b4de6c308401f43ddff76d219b222bf4a2c811dfc5ee966fef28b6b38",
-      "mod": "box_beat_2a5347",
-      "title": "box_beat",
-      "ownerId": "123478401418788864",
-      "ownerName": "hawk39704",
-      "at": "2026-12-29T02:42:04.479Z"
-    },
     {
       "key": "6f063786e1c1c52af2826b0d53377123cb398a4793f8ebf722b3b591ddb77533",
       "mod": "mod_menu_796e25",
