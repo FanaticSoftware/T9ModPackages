@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T14:38:51.052Z",
+  "generated": "2026-12-29T16:38:50.854Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -4836,6 +4836,12 @@
       "id": "540078719356633099",
       "name": "Macabuu90",
       "username": "macabuu90",
+      "modder": true
+    },
+    {
+      "id": "1144350627401568310",
+      "name": "MacBookVirus",
+      "username": "macbookvirus",
       "modder": true
     },
     {
