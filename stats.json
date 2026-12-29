@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T18:49:09.052Z",
+  "generated": "2026-12-29T18:59:09.092Z",
   "mods": {
     "directors_cut": {
       "favorites": 294,
@@ -24,7 +24,7 @@
       }
     },
     "holiday_events": {
-      "favorites": 198,
+      "favorites": 199,
       "rating": {
         "count": 23,
         "average": 4.9
