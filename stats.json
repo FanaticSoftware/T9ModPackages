@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T19:29:09.151Z",
+  "generated": "2026-12-29T21:09:09.312Z",
   "mods": {
     "directors_cut": {
       "favorites": 294,
@@ -227,7 +227,7 @@
       }
     },
     "custom_insertion_317c70": {
-      "favorites": 53,
+      "favorites": 54,
       "rating": {
         "count": 2,
         "average": 4.8
@@ -318,14 +318,14 @@
       }
     },
     "third_person_8d7c94": {
-      "favorites": 19,
+      "favorites": 20,
       "rating": {
         "count": 1,
         "average": 5
       }
     },
     "firebase_z_mimic_step_skip_fd4bc0": {
-      "favorites": 15,
+      "favorites": 16,
       "rating": {
         "count": 2,
         "average": 5
@@ -339,7 +339,7 @@
       }
     },
     "horror_mode_1b2e66": {
-      "favorites": 25,
+      "favorites": 26,
       "rating": {
         "count": 2,
         "average": 5
@@ -374,7 +374,7 @@
       }
     },
     "rouge_run_87efcf": {
-      "favorites": 31,
+      "favorites": 32,
       "rating": {
         "count": 3,
         "average": 5
