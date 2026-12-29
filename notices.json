@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T02:42:46.240Z",
+  "generated": "2026-12-29T07:05:26.579Z",
   "notices": [
+    {
+      "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
+      "status": "approved",
+      "mod": "First Room Box Challenge",
+      "id": "first_room_box_challen_3f372f",
+      "version": "20261229-065159",
+      "progression": "allowed",
+      "reason": "",
+      "by": "saintvertigo",
+      "at": "2026-12-29T07:05:26.416Z"
+    },
     {
       "key": "7b6bc7659171717fd228ade293a6c0689ab7bdb9603f46f289748eeb0f7f9789",
       "status": "collab",
@@ -2111,16 +2122,6 @@
       "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
       "by": "",
       "at": "2026-09-28T00:19:32.716Z"
-    },
-    {
-      "key": "3161ac8d4401d5b2a56369e3612b74e8436193ef247af032d58444c404bee6b5",
-      "status": "collab",
-      "mod": "quick-restart",
-      "id": "quick_restart_9e740d",
-      "version": null,
-      "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
-      "by": "",
-      "at": "2026-09-28T00:19:26.917Z"
     }
   ]
 }
