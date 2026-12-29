@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T04:38:50.748Z",
+  "generated": "2026-12-29T11:38:50.873Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -60,12 +60,6 @@
       "id": "734635435950735461",
       "name": "? Char ?",
       "username": "ughhhhstttoopppp",
-      "modder": true
-    },
-    {
-      "id": "1368618680073584642",
-      "name": "¿",
-      "username": "pkwq",
       "modder": true
     },
     {
@@ -2490,6 +2484,12 @@
       "id": "438825756857204736",
       "name": "eevee",
       "username": "eevee__playzzz",
+      "modder": true
+    },
+    {
+      "id": "1368618680073584642",
+      "name": "ego",
+      "username": "pkwq",
       "modder": true
     },
     {
