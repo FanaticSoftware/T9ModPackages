@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T03:05:16.409Z",
+  "generated": "2026-12-29T02:31:53.496Z",
   "drafts": [
     {
       "id": "1_e59066",
@@ -123,6 +123,17 @@
       "collaboratorNames": {
         "1143908856276189236": "BBQ"
       }
+    },
+    {
+      "id": "box_beat_2a5347",
+      "title": "box_beat",
+      "author": {
+        "id": "123478401418788864",
+        "name": "hawk39704"
+      },
+      "collaborators": [],
+      "claimed": "2026-12-29T02:31:53.496Z",
+      "updated": "2026-12-29T02:31:53.496Z"
     },
     {
       "id": "director",
