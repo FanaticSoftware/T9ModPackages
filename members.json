@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T11:38:50.873Z",
+  "generated": "2026-12-29T12:38:50.908Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1908,12 +1908,6 @@
       "id": "813890710180593705",
       "name": "Cybernova",
       "username": "mohgtheomen",
-      "modder": true
-    },
-    {
-      "id": "205166174713937921",
-      "name": "Cyctorn",
-      "username": "cyctorn",
       "modder": true
     },
     {
