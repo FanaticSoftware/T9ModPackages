@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T09:09:10.057Z",
+  "generated": "2026-12-29T02:42:46.240Z",
   "notices": [
+    {
+      "key": "7b6bc7659171717fd228ade293a6c0689ab7bdb9603f46f289748eeb0f7f9789",
+      "status": "collab",
+      "mod": "box_beat",
+      "id": "box_beat_2a5347",
+      "version": null,
+      "reason": "**pcl0l** accepted your invitation and is now a co-author.",
+      "by": "",
+      "at": "2026-12-29T02:42:46.073Z"
+    },
     {
       "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
       "status": "approved",
@@ -2111,16 +2121,6 @@
       "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
       "by": "",
       "at": "2026-09-28T00:19:26.917Z"
-    },
-    {
-      "key": "697590f28ec3ade0ab6febdee7ec8629e8420a8bfe595b33e49187278b8720d6",
-      "status": "collab",
-      "mod": "Gauntlet V3",
-      "id": "gauntlet_v3_fd7b45",
-      "version": null,
-      "reason": "**ItsJonathan** (@itsjonathan08) accepted your invitation and is now a co-author.",
-      "by": "",
-      "at": "2026-09-27T23:59:42.646Z"
     }
   ]
 }
