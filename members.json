@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T01:38:50.884Z",
+  "generated": "2026-12-29T02:38:50.606Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -2142,6 +2142,12 @@
       "id": "1545749342508425288",
       "name": "DeveloperNick",
       "username": "developernick",
+      "modder": true
+    },
+    {
+      "id": "123478401418788864",
+      "name": "DevHawk",
+      "username": "hawk39704",
       "modder": true
     },
     {
@@ -5886,6 +5892,12 @@
       "id": "1529859394815135965",
       "name": "PaulaDeensPluggV2",
       "username": "pauladeenspluggv2",
+      "modder": true
+    },
+    {
+      "id": "97418435721428992",
+      "name": "pcl0l",
+      "username": "pcl0l",
       "modder": true
     },
     {
