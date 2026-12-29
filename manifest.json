@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T09:09:04.481Z",
+  "generated": "2026-12-29T07:05:20.710Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1318,7 +1318,7 @@
     },
     {
       "title": "First Room Box Challenge",
-      "description": "First Room Box Challenge — V1.0.0\n\nSurvive in the starting area of Die Maschine, where the Mystery Box determines your fate every round.\n\nChallenge Rules:\n\nStart with fists and 2,500 Essence.\n\nYou MUST hit the Mystery Box every round.\n\nOnly one Mystery Box spin is permitted per round.\n\nAt the end of every round, your weapon, ammo mod, weapon rarity and Pack-a-Punch upgrades are removed.\n\nEvery Mystery Box weapon receives randomized rarity, Pack-a-Punch upgrades and an ammo mod.\n\nArmor is retained between rounds.\n\nManual weapon rarity upgrades are disabled.\n\nStarting room exits are permanently locked.\n\nCrafting and loot drops are restricted.\n\nAdditional Features:\n\nArsenal available in the starting area.\n\nDer Wunderfizz available in the starting area.\n\nBoth machines are accessible without turning on the power.\n\nCompatibility:\n\nMap: Die Maschine\n\nMode: Solo\n\nDifficulty: Hard\n\nHow long can you survive when the Mystery Box decides your fate every round?",
+      "description": "First Room Box Challenge — V1.0.1\n\nSurvive in the starting area of Die Maschine, where the Mystery Box determines your fate every round.\n\nChallenge Rules:\n\nStart with fists and 2,500 Essence.\n\nYou MUST hit the Mystery Box every round.\n\nOnly one Mystery Box spin is permitted per round.\n\nAt the end of every round, your weapon, ammo mod, weapon rarity and Pack-a-Punch upgrades are removed.\n\nEvery Mystery Box weapon receives randomized rarity, Pack-a-Punch upgrades and an ammo mod.\n\nArmor is retained between rounds.\n\nManual weapon rarity upgrades are disabled.\n\nStarting room exits are permanently locked.\n\nCrafting and loot drops are restricted.\n\nAdditional Features:\n\nArsenal available in the starting area.\n\nDer Wunderfizz available in the starting area.\n\nBoth machines are accessible without turning on the power.\n\nCompatibility:\n\nMap: Die Maschine\n\nMode: Solo\n\nDifficulty: Hard\n\nHow long can you survive when the Mystery Box decides your fate every round?",
       "author": {
         "discordName": "bettapackazombie",
         "id": "337348822768287747",
@@ -1326,7 +1326,7 @@
       },
       "publishedBy": null,
       "developer": false,
-      "sourceSha256": "c8896cdd5052e02231a0d5e1bcd437a0af903ab47e14d70d121b698c3ea90f50",
+      "sourceSha256": "1650524dfe6e47b3a90eeb5a12fb84a03f44cd309cb7401795bdea581fc231c1",
       "scan": {
         "critical": 0,
         "high": 1,
@@ -1351,20 +1351,25 @@
         "Hard",
         "Solo"
       ],
-      "changelog": "",
+      "changelog": "Addressed an issue where the mod worked in Edit Mode but failed to activate after successful injection through the normal loader. All gameplay features remain unchanged.",
       "highAlerts": [],
       "approved": {
         "by": "saintvertigo",
         "byId": "684408486456852481",
-        "at": "2026-12-28T09:09:03.979Z",
-        "thread": "https://discord.com/channels/1538475911203266600/1587033440900096104"
+        "at": "2026-12-29T07:05:20.269Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1587362550226620466"
       },
       "id": "first_room_box_challen_3f372f",
-      "version": "20261228-090415",
-      "file": "mod_packages/first_room_box_challen_3f372f/first_room_box_challen_3f372f-20261228-090415.cwm",
-      "size": 1348513,
-      "sha256": "14a96c6c74c74c5e4a1ad0b4ecddf5e0eb391d745bdbbdd018a92c57be5db154",
+      "version": "20261229-065159",
+      "file": "mod_packages/first_room_box_challen_3f372f/first_room_box_challen_3f372f-20261229-065159.cwm",
+      "size": 1348924,
+      "sha256": "569105097ed3aea7b3b5ff659541c1b3777f83c2a5aa35f43c15ffef2e1936eb",
       "history": [
+        {
+          "version": "20261229-065159",
+          "changelog": "Addressed an issue where the mod worked in Edit Mode but failed to activate after successful injection through the normal loader. All gameplay features remain unchanged.",
+          "published": "2026-12-29T07:05:20.269Z"
+        },
         {
           "version": "20261228-090415",
           "changelog": "",
