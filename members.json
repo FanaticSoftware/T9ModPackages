@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T23:38:51.165Z",
+  "generated": "2026-12-30T01:38:50.877Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -60,12 +60,6 @@
       "id": "734635435950735461",
       "name": "? Char ?",
       "username": "ughhhhstttoopppp",
-      "modder": true
-    },
-    {
-      "id": "752277294109950062",
-      "name": ".",
-      "username": "flaqco",
       "modder": true
     },
     {
@@ -324,6 +318,12 @@
       "id": "1418076606529933392",
       "name": "🦴 Ashtray 🦴",
       "username": "matchst1ck__",
+      "modder": true
+    },
+    {
+      "id": "752277294109950062",
+      "name": "🪽",
+      "username": "flaqco",
       "modder": true
     },
     {
