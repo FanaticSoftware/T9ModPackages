@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T16:19:10.223Z",
+  "generated": "2026-12-30T16:29:10.222Z",
   "mods": {
     "directors_cut": {
       "favorites": 295,
@@ -94,7 +94,7 @@
       }
     },
     "coop_spawnrate_fix_d47076": {
-      "favorites": 24,
+      "favorites": 25,
       "rating": {
         "count": 4,
         "average": 5
