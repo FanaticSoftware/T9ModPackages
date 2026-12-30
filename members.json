@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T01:38:50.877Z",
+  "generated": "2026-12-30T02:38:51.002Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -4536,6 +4536,12 @@
       "id": "860099347303628801",
       "name": "LCSuperCyber",
       "username": "lcsupercyberyt",
+      "modder": true
+    },
+    {
+      "id": "924431054712995860",
+      "name": "LDM105",
+      "username": "ldm105",
       "modder": true
     },
     {
