@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T07:05:26.579Z",
+  "generated": "2026-12-30T12:00:29.056Z",
   "notices": [
+    {
+      "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
+      "status": "approved",
+      "mod": "DOA 3 MOD MENU",
+      "id": "doa_3_mod_menu_74d738",
+      "version": "20261230-112419",
+      "progression": "off",
+      "reason": "",
+      "by": "teaa_the_silliest",
+      "at": "2026-12-30T12:00:28.776Z"
+    },
     {
       "key": "4db50361414d3873ecc1c70b04bb2fe4472c789580b6cac9455a6db3c710b684",
       "status": "approved",
@@ -2112,16 +2123,6 @@
       "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
       "by": "",
       "at": "2026-09-28T00:21:08.496Z"
-    },
-    {
-      "key": "640385b82f3367c841dc3d10c1cf94156a8b40b8e544e06d3ac04bbb4c702f65",
-      "status": "collab",
-      "mod": "quick-restart",
-      "id": "quick_restart_9e740d",
-      "version": null,
-      "reason": "You are no longer a co-author of this mod. Your copy of the project stays on your PC; you simply cannot sync it with the others any more.",
-      "by": "",
-      "at": "2026-09-28T00:19:32.716Z"
     }
   ]
 }
