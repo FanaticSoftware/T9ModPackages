@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T02:39:09.608Z",
+  "generated": "2026-12-30T03:19:09.656Z",
   "mods": {
     "directors_cut": {
       "favorites": 295,
@@ -10,7 +10,7 @@
       }
     },
     "boss_rush": {
-      "favorites": 117,
+      "favorites": 118,
       "rating": {
         "count": 14,
         "average": 4.8
@@ -416,7 +416,7 @@
       }
     },
     "legion_ac28e9": {
-      "favorites": 6,
+      "favorites": 7,
       "rating": {
         "count": 1,
         "average": 5
@@ -500,7 +500,7 @@
       }
     },
     "boss_rush_fixed": {
-      "favorites": 2,
+      "favorites": 3,
       "rating": {
         "count": 1,
         "average": 5
