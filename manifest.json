@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T07:05:20.710Z",
+  "generated": "2026-12-30T12:00:23.568Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -1133,6 +1133,61 @@
           "4b383ebd1bc36f0a"
         ]
       }
+    },
+    {
+      "title": "DOA 3 MOD MENU",
+      "description": "A dedicated mod menu for Dead Ops Arcade 3! Designed to bring multiple gameplay customization tools together into one convenient menu.\n\nFeatures:\n\n    Toggleable God Mode\n\n    Free Camera / No Clip\n\n    Round selection\n\n    Fate selection\n\n    Controller-friendly menu navigation\n\n    Dedicated Player and World categories\n\n    A hidden surprise Easter egg waiting to be discovered!\n\nTested and Confirmed: Successfully tested through the Round 512 boss fight, progressing to Round 513.\n\nDesigned for solo gameplay, experimentation, exploration and content creation.\n\nCan you discover the hidden Easter egg?\n\nDeveloped by Betta Packa Zombie.",
+      "author": {
+        "discordName": "bettapackazombie",
+        "id": "337348822768287747",
+        "name": "bettapackazombie"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "8ff528e3885ca63c802c63cb4bd3973ccc7be688f237f9d1df202ec3bac571fb",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 25,
+        "rules": "2026.09.26",
+        "summary": "25 medium"
+      },
+      "settings": 0,
+      "tags": [
+        "Utility / Tools",
+        "Rounds / Spawning",
+        "Power-ups",
+        "Player Health / Downs",
+        "Movement",
+        "Dead Ops Arcade",
+        "Easy",
+        "Solo"
+      ],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2026-12-30T12:00:23.152Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1587793467768053897"
+      },
+      "id": "doa_3_mod_menu_74d738",
+      "version": "20261230-112419",
+      "file": "mod_packages/doa_3_mod_menu_74d738/doa_3_mod_menu_74d738-20261230-112419.cwm",
+      "size": 1091159,
+      "sha256": "36ee8b08b34843eb4615ff7428abcdcc943f8677ca935e166ba4ade4b72f43cf",
+      "history": [
+        {
+          "version": "20261230-112419",
+          "changelog": "",
+          "published": "2026-12-30T12:00:23.152Z"
+        }
+      ],
+      "thumbnail": "mod_packages/doa_3_mod_menu_74d738/thumbnail.png",
+      "thumbnailSha256": "80647c00812a3f30b74e089e410d11f640da24f319ec68d6185097e3fe6abefe",
+      "collaborators": []
     },
     {
       "title": "DOA3 All Fates on Start",
