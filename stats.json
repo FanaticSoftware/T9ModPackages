@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T03:39:09.694Z",
+  "generated": "2026-12-30T04:09:09.688Z",
   "mods": {
     "directors_cut": {
       "favorites": 295,
@@ -346,7 +346,7 @@
       }
     },
     "zombies_health_cap_2578e3": {
-      "favorites": 5,
+      "favorites": 6,
       "rating": {
         "count": 2,
         "average": 5
