@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T21:29:09.284Z",
+  "generated": "2026-12-30T00:49:09.493Z",
   "mods": {
     "directors_cut": {
       "favorites": 295,
@@ -115,7 +115,7 @@
       }
     },
     "start_with_chrysal_456002": {
-      "favorites": 131,
+      "favorites": 132,
       "rating": {
         "count": 14,
         "average": 5
@@ -227,7 +227,7 @@
       }
     },
     "custom_insertion_317c70": {
-      "favorites": 54,
+      "favorites": 53,
       "rating": {
         "count": 2,
         "average": 4.8
@@ -276,7 +276,7 @@
       }
     },
     "weapon_mod_51daaf": {
-      "favorites": 34,
+      "favorites": 33,
       "rating": {
         "count": 8,
         "average": 4.6
