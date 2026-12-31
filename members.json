@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T16:38:51.266Z",
+  "generated": "2026-12-31T17:38:51.759Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -1440,6 +1440,12 @@
       "id": "716098453226258486",
       "name": "C O O P",
       "username": "coopswrld",
+      "modder": true
+    },
+    {
+      "id": "158206859835080704",
+      "name": "c0ng",
+      "username": "c0ng",
       "modder": true
     },
     {
