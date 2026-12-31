@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T19:09:11.508Z",
+  "generated": "2026-12-31T22:09:11.521Z",
   "mods": {
     "directors_cut": {
       "favorites": 295,
@@ -257,8 +257,8 @@
     "stackable_perks_cf3a81": {
       "favorites": 21,
       "rating": {
-        "count": 0,
-        "average": 0
+        "count": 1,
+        "average": 5
       }
     },
     "point_per_bullit_8a7781": {
