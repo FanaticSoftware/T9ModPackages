@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T17:38:51.759Z",
+  "generated": "2026-12-31T20:38:51.425Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -7467,12 +7467,6 @@
       "modder": true
     },
     {
-      "id": "1104050654919528490",
-      "name": "Tendan",
-      "username": "tendan_f",
-      "modder": true
-    },
-    {
       "id": "757360865346322472",
       "name": "terikgg246",
       "username": "terik3466",
@@ -8682,6 +8676,12 @@
       "id": "268129579401609216",
       "name": "에테르",
       "username": "ethervfx",
+      "modder": true
+    },
+    {
+      "id": "529305695904858132",
+      "name": "전분(Mama_Stiletto)",
+      "username": "jeonbun",
       "modder": true
     },
     {
