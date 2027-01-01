@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T02:49:11.825Z",
+  "generated": "2027-01-01T08:29:12.220Z",
   "mods": {
     "directors_cut": {
       "favorites": 295,
@@ -17,7 +17,7 @@
       }
     },
     "onslaught_survival": {
-      "favorites": 171,
+      "favorites": 172,
       "rating": {
         "count": 13,
         "average": 4.8
