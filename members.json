@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T17:38:51.446Z",
+  "generated": "2027-01-01T20:38:51.397Z",
   "members": [
     {
       "id": "1583489315302932571",
@@ -33,15 +33,15 @@
       "modder": true
     },
     {
-      "id": "896481137533268062",
-      "name": "! FLEX WIPES FRIDAY",
-      "username": "burningmanticore",
-      "modder": true
-    },
-    {
       "id": "495268465603772416",
       "name": "! FNCY",
       "username": "_fncy",
+      "modder": true
+    },
+    {
+      "id": "896481137533268062",
+      "name": "! GODZ ON TOP !",
+      "username": "burningmanticore",
       "modder": true
     },
     {
@@ -8544,6 +8544,12 @@
       "id": "1574094341025300560",
       "name": "ziane",
       "username": "ziane7",
+      "modder": true
+    },
+    {
+      "id": "620027886593638401",
+      "name": "𝓩𝓚𝟓𝟐",
+      "username": "zk53",
       "modder": true
     },
     {
