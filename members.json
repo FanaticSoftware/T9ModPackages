@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T20:38:51.425Z",
+  "generated": "2027-01-01T01:38:51.302Z",
   "members": [
     {
       "id": "544286066480381953",
@@ -3252,6 +3252,12 @@
       "id": "503531162132545536",
       "name": "Greedo",
       "username": "whoshotfirst",
+      "modder": true
+    },
+    {
+      "id": "1508789356721213540",
+      "name": "Gregmo82",
+      "username": "gregmo82",
       "modder": true
     },
     {
