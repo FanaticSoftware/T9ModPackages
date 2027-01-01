@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T12:38:51.277Z",
+  "generated": "2027-01-01T13:38:51.508Z",
   "members": [
     {
       "id": "1583489315302932571",
@@ -330,6 +330,12 @@
       "id": "1264583492495216759",
       "name": "0vwlcs",
       "username": "0vwlcs",
+      "modder": true
+    },
+    {
+      "id": "795602679191699487",
+      "name": "1539ncalvert",
+      "username": "sierxoclock",
       "modder": true
     },
     {
@@ -6876,12 +6882,6 @@
       "id": "114040764912107522",
       "name": "SictionArc",
       "username": "sictionarc",
-      "modder": true
-    },
-    {
-      "id": "795602679191699487",
-      "name": "sierxoclock",
-      "username": "sierxoclock",
       "modder": true
     },
     {
