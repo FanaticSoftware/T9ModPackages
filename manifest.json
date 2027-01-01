@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T12:00:23.568Z",
+  "generated": "2027-01-01T20:15:34.525Z",
   "packages": [
     {
       "title": "4 Player Onslaught",
@@ -2357,6 +2357,66 @@
       ],
       "thumbnail": "mod_packages/mod_menu_c75d87/thumbnail.png",
       "thumbnailSha256": "880d6f1f5cf4b8e82d5b0b44d665eeaae24da098485a4f9c736ed46d5f36a5a2",
+      "collaborators": []
+    },
+    {
+      "title": "Unlimited Arsenal",
+      "description": "Crafting Table – Unlimited Use | V1.0.0\n\nUnleash unlimited firepower in Black Ops Cold War Zombies with infinite equipment and scorestreak usage.\n\nMain Features:\n\n    Unlimited Chopper Gunner: Remain airborne indefinitely with unlimited ammunition and no flight time limit. The helicopter continues flying without ever forcing you to exit. Stay in the sky for as many rounds as you want!\n\n    Unlimited War Machine: Launch grenades with infinite ammunition.\n\n    Unlimited Death Machine: Unleash continuous firepower without ammunition restrictions.\n\n    Unlimited Tactical Equipment: Repeatedly use tactical equipment without running out.\n\n    Unlimited Lethal Equipment: Continuously use grenades and explosives without depletion.\n\n    No Repurchasing: Use supported equipment repeatedly without returning to the Crafting Table.*\n    Persistent HUD: A small, always-visible HUD displays the current round, kills and points, even while operating the Chopper Gunner or other aerial scorestreaks.\n\n* Outbreak Notice: The mod currently works in Outbreak, but equipment must be repurchased after every round/world transition to reactivate unlimited usage. An update to resolve this limitation is currently in development.\n\nDeveloped by BeTTaPacKaZomBiE.",
+      "author": {
+        "discordName": "bettapackazombie",
+        "id": "337348822768287747",
+        "name": "bettapackazombie"
+      },
+      "publishedBy": null,
+      "developer": false,
+      "sourceSha256": "c1bd6256f06661f323e7dc437b97d3d42988443e41985df598c541334c13cafa",
+      "scan": {
+        "critical": 0,
+        "high": 0,
+        "low": 1,
+        "medium": 26,
+        "rules": "2026.09.26",
+        "summary": "26 medium, 1 low"
+      },
+      "settings": 0,
+      "tags": [
+        "Gameplay Overhaul",
+        "Quality of Life",
+        "Cosmetic / HUD",
+        "Weapons",
+        "Scorestreaks",
+        "Salvage / Crafting",
+        "Die Maschine",
+        "Firebase Z",
+        "Mauer der Toten",
+        "Forsaken",
+        "Outbreak",
+        "Easy",
+        "Solo"
+      ],
+      "changelog": "",
+      "noProgression": true,
+      "highAlerts": [],
+      "approved": {
+        "by": "teaa_the_silliest",
+        "byId": "1214090251178352677",
+        "at": "2027-01-01T20:15:34.209Z",
+        "thread": "https://discord.com/channels/1538475911203266600/1587861556270600256"
+      },
+      "id": "modded_table_5bc5d8",
+      "version": "20261230-155453",
+      "file": "mod_packages/modded_table_5bc5d8/modded_table_5bc5d8-20261230-155453.cwm",
+      "size": 899469,
+      "sha256": "60b62505eadfdaac63cd3ed884fa01a13e2484f856cf38612dda2fb4ef99bc1c",
+      "history": [
+        {
+          "version": "20261230-155453",
+          "changelog": "",
+          "published": "2027-01-01T20:15:34.209Z"
+        }
+      ],
+      "thumbnail": "mod_packages/modded_table_5bc5d8/thumbnail.png",
+      "thumbnailSha256": "efedbfcb059cde879eeb278e9fbd1932dc53f661c2ed48106690bc44e2bab664",
       "collaborators": []
     },
     {
