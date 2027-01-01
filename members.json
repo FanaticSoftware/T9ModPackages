@@ -1,13 +1,7 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T01:38:51.302Z",
+  "generated": "2027-01-01T02:38:51.317Z",
   "members": [
-    {
-      "id": "544286066480381953",
-      "name": "࣪ ִֶָ☾.݁ᛪ༙ Xyra ࣪ ִֶָ☾.݁ᛪ༙",
-      "username": "unchartedsandwich",
-      "modder": true
-    },
     {
       "id": "1583489315302932571",
       "name": "_____ping_____",
@@ -7704,6 +7698,12 @@
       "id": "361226212003020800",
       "name": "ToPicky_4U",
       "username": "topicky4u",
+      "modder": true
+    },
+    {
+      "id": "544286066480381953",
+      "name": "Torta de Hamon y Huevo",
+      "username": "unchartedsandwich",
       "modder": true
     },
     {
